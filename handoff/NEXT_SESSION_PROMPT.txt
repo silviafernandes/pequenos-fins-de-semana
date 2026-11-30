@@ -1,0 +1,33 @@
+Continue the Pequenos fins de semana project using this handoff archive.
+
+Read HANDOFF.md, handoff/CURRENT_STATUS.md, handoff/PROJECT_CONTEXT.md and
+handoff/RUNBOOK.md before making changes. The frozen code/data base is
+dcdc813c7ee2b5d6a5f9fa51599ab64d069aee37; check current remote main before new work.
+
+Live site: https://silviafernandes.github.io/pequenos-fins-de-semana/
+Repo: https://github.com/silviafernandes/pequenos-fins-de-semana
+
+This is a Portuguese family-activity site for children UNDER 3, within 15 km in
+a straight line of CTT 4 Caminhos, Senhora da Hora. Prefer 10:00 and sessions
+finishing before the nap, but optional filters start OFF. Never include a 3+
+activity as a baby match. Require exact session/venue evidence and real source
+freshness. Unknown source end times stay null; the UI and Google Calendar use
+a labelled one-hour estimate. An advertised form is not proof of vacancies.
+
+Preserve the approved Mali headings, watermelon pink/navy theme, large randomized
+paper-collage header without a shuffle button, compact permanent-place cards
+with Waze, and the collapsed source panel. Do not restore removed stats, banners,
+introductory labels, or the Novos anúncios section.
+
+The immediate handoff is complete; no feature PR is waiting. The strongest
+candidate next work is collection upkeep: new Matosinhos posters need review;
+PlayLab has a changed programme signal and a fallback expiring 13 December;
+the 6 December 16:00 Maia concert still lacks a post link/year/age verification;
+Pumpkin's old agenda URL returns 404. See the status file for facts and evidence.
+
+The user prefers concrete work and minimal confirmation. Apply the current
+session's authorization and available tools; don't ask for information already
+in the repo or source reports. Keep a proposed next task distinct from an
+already-authorized request. Run the relevant checks and verify any publication.
+Do not send real Telegram test messages as a routine test, expose credentials,
+sign into private forms, bypass authentication, or invent event details.

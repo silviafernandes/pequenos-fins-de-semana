@@ -1,0 +1,814 @@
+{
+  "formatVersion": 1,
+  "project": "Pequenos fins de semana",
+  "preparedOn": "2026-11-30",
+  "timezone": "Europe/Lisbon",
+  "repository": "https://github.com/silviafernandes/pequenos-fins-de-semana",
+  "liveWebsite": "https://silviafernandes.github.io/pequenos-fins-de-semana/",
+  "sourceRevision": "dcdc813c7ee2b5d6a5f9fa51599ab64d069aee37",
+  "sourceTree": "bc98ca31ddae39990b6adb7e5d95f554dd0530a2",
+  "latestFeatureRevision": "67ded9cbce6741319841ab589f82f662b12202b9",
+  "dataUpdatedAt": "2026-11-30T22:30:31+00:00",
+  "snapshot": {
+    "trackedSourceFiles": 127,
+    "trackedSourceBytes": 1576211,
+    "sources": 29,
+    "publishedSessions": 19,
+    "pendingRecords": 29,
+    "collectedOutings": 2,
+    "permanentPlaces": 17,
+    "confirmedPlaygrounds": 13
+  },
+  "validation": {
+    "latestProductionRun": 46527197021,
+    "productionConclusion": "success",
+    "pythonTests": 143,
+    "javascriptTests": 11,
+    "latestFullBrowserCIRun": 45027013980,
+    "newLocalTestsRun": false,
+    "localEnvironmentStartup": "failed: gateway_unavailable HTTP 503"
+  },
+  "archive": {
+    "type": "GitHub source ZIP",
+    "containsGitDatabase": false,
+    "containsInstalledDependencies": false,
+    "containsRuntimeCredentials": false,
+    "sourceFilesPreservedFromBaseTree": true
+  },
+  "handoffFiles": [
+    "HANDOFF.md",
+    "handoff/NEXT_SESSION_PROMPT.txt",
+    "handoff/PROJECT_CONTEXT.md",
+    "handoff/RUNBOOK.md",
+    "handoff/CURRENT_STATUS.md",
+    "handoff/HISTORY.md",
+    "handoff/verify_snapshot.py",
+    "handoff/VALIDATION.md",
+    "handoff/SOURCE_HEALTH.json",
+    "handoff/MANIFEST.json"
+  ],
+  "sourceFiles": [
+    {
+      "path": ".env.example",
+      "gitBlobSha": "d1f44d2e4db0653aa1f3a8494e829505a5bad392",
+      "sizeBytes": 138,
+      "mode": "100644"
+    },
+    {
+      "path": ".github/workflows/site.yml",
+      "gitBlobSha": "becb467a0328d3ca774832fa10ec66c35010b1e1",
+      "sizeBytes": 4618,
+      "mode": "100644"
+    },
+    {
+      "path": ".github/workflows/telegram.yml",
+      "gitBlobSha": "3ae55e4c5fe46e67d036a50679bfbf08f1a5b47b",
+      "sizeBytes": 1261,
+      "mode": "100644"
+    },
+    {
+      "path": ".gitignore",
+      "gitBlobSha": "1f75cc6c92b00a49c8a3f233124f2db0cef924f4",
+      "sizeBytes": 92,
+      "mode": "100644"
+    },
+    {
+      "path": "CODEX_START_HERE.md",
+      "gitBlobSha": "f1ae299af473a98e2a93509b6d920cb9d51d6b32",
+      "sizeBytes": 2452,
+      "mode": "100644"
+    },
+    {
+      "path": "README.md",
+      "gitBlobSha": "9c6858cf3aaac1551b685cbd7895f792715b8ac0",
+      "sizeBytes": 21280,
+      "mode": "100644"
+    },
+    {
+      "path": "docs-outings.md",
+      "gitBlobSha": "aeb863a179f61908b8c8998311bb874b233eda8d",
+      "sizeBytes": 1793,
+      "mode": "100644"
+    },
+    {
+      "path": "docs-playlab.md",
+      "gitBlobSha": "622e56c1a70e57da383b84073b481a57697c9e5c",
+      "sizeBytes": 1830,
+      "mode": "100644"
+    },
+    {
+      "path": "docs/christmas-markets-2026.md",
+      "gitBlobSha": "656d39a00d412c1dca677fc8394df14e7a657375",
+      "sizeBytes": 3709,
+      "mode": "100644"
+    },
+    {
+      "path": "docs/city-agendas.md",
+      "gitBlobSha": "7e6d3d0a159f3801fe11807ea229e43f8468f043",
+      "sizeBytes": 2994,
+      "mode": "100644"
+    },
+    {
+      "path": "docs/code-review-2026-11-19.md",
+      "gitBlobSha": "dd130536cbb6ec373aba897effafd68fa6e35c1c",
+      "sizeBytes": 5898,
+      "mode": "100644"
+    },
+    {
+      "path": "docs/collection-audit-2026-11-18.md",
+      "gitBlobSha": "5f9ff27ea30bacc469c6882b7c53415a8bd54ced",
+      "sizeBytes": 4792,
+      "mode": "100644"
+    },
+    {
+      "path": "docs/database-audit-2026-11-18.md",
+      "gitBlobSha": "cf0ad24101032cc0eca5673973dc870c97d5c092",
+      "sizeBytes": 5146,
+      "mode": "100644"
+    },
+    {
+      "path": "docs/maia-collection.md",
+      "gitBlobSha": "4ccc41ecadc461303001e561f9a4ddbbd316586f",
+      "sizeBytes": 2568,
+      "mode": "100644"
+    },
+    {
+      "path": "docs/preview-estatico-2026-11-09.html",
+      "gitBlobSha": "36d0173deec1ec1d2d113b5e053ed84e43075262",
+      "sizeBytes": 30451,
+      "mode": "100644"
+    },
+    {
+      "path": "docs/programme-collectors.md",
+      "gitBlobSha": "acb471643d4b8fdf26ddf058e7a927b14bf39f95",
+      "sizeBytes": 5447,
+      "mode": "100644"
+    },
+    {
+      "path": "index.html",
+      "gitBlobSha": "762ebff84f25e6bec7e8d84ffc81c15e6ba4a181",
+      "sizeBytes": 604,
+      "mode": "100644"
+    },
+    {
+      "path": "package-lock.json",
+      "gitBlobSha": "89f202ef1dec4286ebe54b905d80ed83e28a266f",
+      "sizeBytes": 60989,
+      "mode": "100644"
+    },
+    {
+      "path": "package.json",
+      "gitBlobSha": "aacf80521f3560d87c342722a6060afcfec40870",
+      "sizeBytes": 538,
+      "mode": "100644"
+    },
+    {
+      "path": "public/data/discoveries.json",
+      "gitBlobSha": "7cdf333d0fa83d3874c18e65e404b6f48270d731",
+      "sizeBytes": 170026,
+      "mode": "100644"
+    },
+    {
+      "path": "public/data/events.json",
+      "gitBlobSha": "89eed9698fa2c9f36000fd586cc22812db2951be",
+      "sizeBytes": 100735,
+      "mode": "100644"
+    },
+    {
+      "path": "public/data/history.json",
+      "gitBlobSha": "f53ef522de27919e3d424b2d6d11b47c7531f65d",
+      "sizeBytes": 11133,
+      "mode": "100644"
+    },
+    {
+      "path": "public/data/maia-programmes.json",
+      "gitBlobSha": "32ac7030f238f609e065e1b5a40537efddeff448",
+      "sizeBytes": 1706,
+      "mode": "100644"
+    },
+    {
+      "path": "public/data/playlab-programme.json",
+      "gitBlobSha": "0287791350a9a5c27ca339e2180c4699053e40b6",
+      "sizeBytes": 1692,
+      "mode": "100644"
+    },
+    {
+      "path": "public/data/poster-reviews.json",
+      "gitBlobSha": "aee767bc856109496f7bf2b4e34293c886dfa8f4",
+      "sizeBytes": 705,
+      "mode": "100644"
+    },
+    {
+      "path": "public/data/venues.json",
+      "gitBlobSha": "ebf292d07a5dcd7149de7352aa5e541b36908310",
+      "sizeBytes": 9796,
+      "mode": "100644"
+    },
+    {
+      "path": "public/data/watchlist.json",
+      "gitBlobSha": "ac9c274bb31abd02b983a8773840afb44c463a35",
+      "sizeBytes": 7937,
+      "mode": "100644"
+    },
+    {
+      "path": "public/fonts/body-OFL.txt",
+      "gitBlobSha": "441171d68ee2fcc970bd0ad894f815050ef895ae",
+      "sizeBytes": 4389,
+      "mode": "100644"
+    },
+    {
+      "path": "public/fonts/body-bold.woff2",
+      "gitBlobSha": "04e87c73ef978b0aaa5b23db90545a2b63d2716f",
+      "sizeBytes": 14992,
+      "mode": "100644"
+    },
+    {
+      "path": "public/fonts/body.woff2",
+      "gitBlobSha": "89d464e8158656f9bb6da1a436f2bcdf3315b35a",
+      "sizeBytes": 14872,
+      "mode": "100644"
+    },
+    {
+      "path": "public/fonts/heading-OFL.txt",
+      "gitBlobSha": "46a9a7c5a163cc2bd05ae26c8f7cd7e65ed492ac",
+      "sizeBytes": 4381,
+      "mode": "100644"
+    },
+    {
+      "path": "public/fonts/heading.woff2",
+      "gitBlobSha": "62f8891d0df9000966cf99a7440b8b3e66038537",
+      "sizeBytes": 18532,
+      "mode": "100644"
+    },
+    {
+      "path": "public/illustrations/activity-art.webp",
+      "gitBlobSha": "2efd1ea74959719b8a55984a08053f80eb80725b",
+      "sizeBytes": 52886,
+      "mode": "100644"
+    },
+    {
+      "path": "public/illustrations/activity-festival.webp",
+      "gitBlobSha": "f5f33a2d015722e64056eddcab25718e24d8d7b2",
+      "sizeBytes": 37168,
+      "mode": "100644"
+    },
+    {
+      "path": "public/illustrations/activity-music.webp",
+      "gitBlobSha": "fa900e875df4a365a33071f69aaacee9e95ca851",
+      "sizeBytes": 36454,
+      "mode": "100644"
+    },
+    {
+      "path": "public/illustrations/activity-nature.webp",
+      "gitBlobSha": "263dd76c6eab3ebad549ec55227f6dbee66842fe",
+      "sizeBytes": 37766,
+      "mode": "100644"
+    },
+    {
+      "path": "public/illustrations/activity-sensory.webp",
+      "gitBlobSha": "a2862db2e16a66b4fd7cb79f82530e5ffa989e03",
+      "sizeBytes": 62704,
+      "mode": "100644"
+    },
+    {
+      "path": "public/illustrations/activity-sports.webp",
+      "gitBlobSha": "5d3c8e52d8a83162c13e77d2edaa649a56a60970",
+      "sizeBytes": 41304,
+      "mode": "100644"
+    },
+    {
+      "path": "public/illustrations/activity-stories.webp",
+      "gitBlobSha": "6cc1df5e6805b44e0b3ec85d0ba6d6f1325080fe",
+      "sizeBytes": 31580,
+      "mode": "100644"
+    },
+    {
+      "path": "public/illustrations/explore.svg",
+      "gitBlobSha": "e281daa266687d42f5970c99dc9cf290a302af62",
+      "sizeBytes": 652,
+      "mode": "100644"
+    },
+    {
+      "path": "public/illustrations/header-paper-bird.webp",
+      "gitBlobSha": "c1a5c39da2d7fdab2636d4104e357fecc76a0db8",
+      "sizeBytes": 67770,
+      "mode": "100644"
+    },
+    {
+      "path": "public/illustrations/header-paper-butterfly.webp",
+      "gitBlobSha": "98a0ce611daffb02551644e2d068a66aa03421fc",
+      "sizeBytes": 82268,
+      "mode": "100644"
+    },
+    {
+      "path": "public/illustrations/header-paper-city.webp",
+      "gitBlobSha": "d2d1fbf8a9271dcc2ac4c3d766483e6a344f3d5b",
+      "sizeBytes": 95090,
+      "mode": "100644"
+    },
+    {
+      "path": "public/illustrations/header-paper-music.webp",
+      "gitBlobSha": "49496370ca939e306d03b51ca013a9b0c8d8515b",
+      "sizeBytes": 71588,
+      "mode": "100644"
+    },
+    {
+      "path": "public/illustrations/making.svg",
+      "gitBlobSha": "fd42ce8e307d9239a3aafafc01cb185c0edbac74",
+      "sizeBytes": 1079,
+      "mode": "100644"
+    },
+    {
+      "path": "public/illustrations/music.svg",
+      "gitBlobSha": "93a8c1f3e4b3116cfeac8abe3119cd2c0ef31b7a",
+      "sizeBytes": 1035,
+      "mode": "100644"
+    },
+    {
+      "path": "public/illustrations/play-pattern.svg",
+      "gitBlobSha": "25edecb887e660d5850b517a3758a4ccb8ba6996",
+      "sizeBytes": 921,
+      "mode": "100644"
+    },
+    {
+      "path": "public/illustrations/stories.svg",
+      "gitBlobSha": "8cb1c574730f6afb185deb1b575c36b902028a0e",
+      "sizeBytes": 1100,
+      "mode": "100644"
+    },
+    {
+      "path": "public/illustrations/weekend.svg",
+      "gitBlobSha": "74fa2ab1a52d1002bd514ff6f5e6b259a7124527",
+      "sizeBytes": 2631,
+      "mode": "100644"
+    },
+    {
+      "path": "requirements.txt",
+      "gitBlobSha": "c010b16870907394cfb3e61f9aac2fd714179875",
+      "sizeBytes": 89,
+      "mode": "100644"
+    },
+    {
+      "path": "scripts/adapters.py",
+      "gitBlobSha": "69d131508f11711fb87cb7043a816c7404930a0d",
+      "sizeBytes": 7582,
+      "mode": "100644"
+    },
+    {
+      "path": "scripts/allegrow.py",
+      "gitBlobSha": "b84477f821047fd0285ab64631668d9da204f750",
+      "sizeBytes": 6808,
+      "mode": "100644"
+    },
+    {
+      "path": "scripts/audit_database.py",
+      "gitBlobSha": "8bbb996f8e03af71ab614320d060362ef6da6d3a",
+      "sizeBytes": 3684,
+      "mode": "100644"
+    },
+    {
+      "path": "scripts/deployment_changes.py",
+      "gitBlobSha": "7500ee5f3571750c2662542b8c53e6ae1978f43f",
+      "sizeBytes": 3644,
+      "mode": "100644"
+    },
+    {
+      "path": "scripts/eligibility.py",
+      "gitBlobSha": "d6a05e45482c5a0e3b16a758867f3fe6e78f1949",
+      "sizeBytes": 5322,
+      "mode": "100644"
+    },
+    {
+      "path": "scripts/knockknock.py",
+      "gitBlobSha": "f8dc7407d11979e911e0114c3a9f9fdeb2c792e5",
+      "sizeBytes": 6700,
+      "mode": "100644"
+    },
+    {
+      "path": "scripts/maia.py",
+      "gitBlobSha": "da98c6869c35d37d0eeca03891b0a12e87d00f11",
+      "sizeBytes": 11075,
+      "mode": "100644"
+    },
+    {
+      "path": "scripts/official_agendas.py",
+      "gitBlobSha": "a87d96cb0b76f38e67f675c4e0367a0fa0df9c3d",
+      "sizeBytes": 5774,
+      "mode": "100644"
+    },
+    {
+      "path": "scripts/outings.py",
+      "gitBlobSha": "8395fc024d22394c05380cced8a72481654eb15b",
+      "sizeBytes": 8544,
+      "mode": "100644"
+    },
+    {
+      "path": "scripts/playlab.py",
+      "gitBlobSha": "37f21f8a9b2cf4104303858de51cc1aeac7987bc",
+      "sizeBytes": 12449,
+      "mode": "100644"
+    },
+    {
+      "path": "scripts/posters.py",
+      "gitBlobSha": "9830565b6ebb661ca367132f6c33264f7860037c",
+      "sizeBytes": 5618,
+      "mode": "100644"
+    },
+    {
+      "path": "scripts/seed.py",
+      "gitBlobSha": "dc8ce057ce5824dad68f804b0c576f780f3ddb6f",
+      "sizeBytes": 2780,
+      "mode": "100644"
+    },
+    {
+      "path": "scripts/source_health.py",
+      "gitBlobSha": "444c9baf91caf91bc9885c2a14cf46b07fe50b5a",
+      "sizeBytes": 1885,
+      "mode": "100644"
+    },
+    {
+      "path": "scripts/telegram_alerts.py",
+      "gitBlobSha": "c4bb42b54f3ef77e300b8cb5b8749775743ce106",
+      "sizeBytes": 5844,
+      "mode": "100644"
+    },
+    {
+      "path": "scripts/update.py",
+      "gitBlobSha": "89f61f8967407e0e62ac788da99acde6c0c1f673",
+      "sizeBytes": 45968,
+      "mode": "100644"
+    },
+    {
+      "path": "src/App.jsx",
+      "gitBlobSha": "f1cf1d0f2bbbb49afa6d3624a6610a391ac60e81",
+      "sizeBytes": 26955,
+      "mode": "100644"
+    },
+    {
+      "path": "src/HeaderCollage.jsx",
+      "gitBlobSha": "b9ff545cb28c422950b34c9d1c6d00d23f314885",
+      "sizeBytes": 764,
+      "mode": "100644"
+    },
+    {
+      "path": "src/activityArtwork.js",
+      "gitBlobSha": "876fea427276844ce8a269bd0b4a6abcf0b23b21",
+      "sizeBytes": 1218,
+      "mode": "100644"
+    },
+    {
+      "path": "src/age.js",
+      "gitBlobSha": "3bbd8b8fee48d4a96cf1c1c489f47151cf6f63a2",
+      "sizeBytes": 1139,
+      "mode": "100644"
+    },
+    {
+      "path": "src/calendar.js",
+      "gitBlobSha": "e5855882d23ce04c9452f2c7f95f95fb2cd13a39",
+      "sizeBytes": 2486,
+      "mode": "100644"
+    },
+    {
+      "path": "src/collages.js",
+      "gitBlobSha": "288e5324824598e382cbee436710a47ef5c9e6ec",
+      "sizeBytes": 585,
+      "mode": "100644"
+    },
+    {
+      "path": "src/dates.js",
+      "gitBlobSha": "8ee0fbc5ffe9d52a4fef6aa8ab384c157d6d2082",
+      "sizeBytes": 2622,
+      "mode": "100644"
+    },
+    {
+      "path": "src/eligibility.js",
+      "gitBlobSha": "29a6d8d212f9fe5d8b9650d994fc1390d35687f1",
+      "sizeBytes": 2935,
+      "mode": "100644"
+    },
+    {
+      "path": "src/evergreenIdeas.json",
+      "gitBlobSha": "3bf56609982a7acf0e29f205470195d2fba2086d",
+      "sizeBytes": 31243,
+      "mode": "100644"
+    },
+    {
+      "path": "src/favorites.js",
+      "gitBlobSha": "24ddc03d5a65fba3d55dac75f16a502408cdc987",
+      "sizeBytes": 509,
+      "mode": "100644"
+    },
+    {
+      "path": "src/feeds.js",
+      "gitBlobSha": "2df6b390941b9a68b6e19b688cbc04f73128acde",
+      "sizeBytes": 1160,
+      "mode": "100644"
+    },
+    {
+      "path": "src/ideas.js",
+      "gitBlobSha": "162204578d71f7593b2c068784c37d15ddda1696",
+      "sizeBytes": 2313,
+      "mode": "100644"
+    },
+    {
+      "path": "src/initialData.json",
+      "gitBlobSha": "942268649e5b69d3ebe03c2098c423ada6e8ea2f",
+      "sizeBytes": 16215,
+      "mode": "100644"
+    },
+    {
+      "path": "src/initialDiscoveries.json",
+      "gitBlobSha": "f75d0fbc6ef5ae08530c90712c8a45eb689092b3",
+      "sizeBytes": 53,
+      "mode": "100644"
+    },
+    {
+      "path": "src/initialHistory.json",
+      "gitBlobSha": "81fe5939b6c7d28a4324756c7907d2050d51cb94",
+      "sizeBytes": 527,
+      "mode": "100644"
+    },
+    {
+      "path": "src/main.jsx",
+      "gitBlobSha": "2e90f37bada316ce856fb6f9f7a17d59cbd1af4f",
+      "sizeBytes": 224,
+      "mode": "100644"
+    },
+    {
+      "path": "src/navigation.js",
+      "gitBlobSha": "a830dc609083f342cc68f99b3b197ec60f614be8",
+      "sizeBytes": 221,
+      "mode": "100644"
+    },
+    {
+      "path": "src/recency.js",
+      "gitBlobSha": "9e0f94bcf8c2ab6c708ee70a62269acfcf7eea5d",
+      "sizeBytes": 349,
+      "mode": "100644"
+    },
+    {
+      "path": "src/search.js",
+      "gitBlobSha": "0c4de40e9bde7e08fbadc5e39f98137eedf2c337",
+      "sizeBytes": 129,
+      "mode": "100644"
+    },
+    {
+      "path": "src/styles.css",
+      "gitBlobSha": "3553e08c275304f4ea3ddd54201f5614b7b4db74",
+      "sizeBytes": 38936,
+      "mode": "100644"
+    },
+    {
+      "path": "src/timing.js",
+      "gitBlobSha": "1f36415d16c2c3f3eb93780a63c75bdcbfc63310",
+      "sizeBytes": 1692,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/browser.cjs",
+      "gitBlobSha": "cd968dac3609c659216f7ddd8d15b3abd5a3d8d1",
+      "sizeBytes": 27302,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/fixtures/allegrow-activity.json",
+      "gitBlobSha": "a65e092c8d92d90f0dc68a4d3f6de4c66d16ea83",
+      "sizeBytes": 520,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/fixtures/allegrow-public-list.json",
+      "gitBlobSha": "aa980ffad607e9f1ed0fa43e31dee3d6bf1f8263",
+      "sizeBytes": 3164,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/fixtures/allegrow-sources.md",
+      "gitBlobSha": "804d3d6e24ae9c4af99a2d54662f7b653022499b",
+      "sizeBytes": 604,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/fixtures/josefina-programme.html",
+      "gitBlobSha": "7928c2fe59969e2a04d734ebc10eb4b2b34c2b2e",
+      "sizeBytes": 953,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/fixtures/josefina-season-2026-27.html",
+      "gitBlobSha": "78bcf4db66b59e2152f32024cbca75613d2887ab",
+      "sizeBytes": 1022,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/fixtures/maia-contamina.html",
+      "gitBlobSha": "ffab163800f7013fccc15e04d92c8c9355945e78",
+      "sizeBytes": 602,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/fixtures/maia-monthly.html",
+      "gitBlobSha": "7c26bf770bf0e4c74040ba34e23f8eefe76f6485",
+      "sizeBytes": 1289,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/fixtures/matosinhos-paninho.html",
+      "gitBlobSha": "69c4455344e32e39058b63be31c112326a9c0d37",
+      "sizeBytes": 3236,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/fixtures/matosinhos-yoga-poster.html",
+      "gitBlobSha": "a0ac41598be8066bed7ace4c9e005edfff1b3e54",
+      "sizeBytes": 891,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/fixtures/music-programme.html",
+      "gitBlobSha": "347648c1f1bbbd1d7ee41aabda370197e7a25609",
+      "sizeBytes": 3365,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/fixtures/outings/ferreira-market.html",
+      "gitBlobSha": "c54daafa80ea87d5013bf2e1e99bccb906b7f2f6",
+      "sizeBytes": 3084,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/fixtures/outings/maia-market.html",
+      "gitBlobSha": "c152d9a35c0c927c08952376590593e7ab9fee17",
+      "sizeBytes": 4460,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/fixtures/outings/sea-en.html",
+      "gitBlobSha": "83692224f68475f80eaf930c6eba3dd9ac38bfa0",
+      "sizeBytes": 489,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/fixtures/outings/sea-faq.html",
+      "gitBlobSha": "c440ca8e83910303f85260e4a2460f3a97413fc6",
+      "sizeBytes": 1643,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/fixtures/outings/serralves-market.html",
+      "gitBlobSha": "f59ad051ef5481090e012782d189d89ff6561bc0",
+      "sizeBytes": 1293,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/fixtures/porto-festival.html",
+      "gitBlobSha": "8e8c96f836dc1ae8ccb57f58b70e27d3df92007d",
+      "sizeBytes": 302,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/fixtures/porto-papi.html",
+      "gitBlobSha": "fa34a885a389398e16079368db9f2e134c262776",
+      "sizeBytes": 815,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/fixtures/visitmaia-parade.html",
+      "gitBlobSha": "b29d65000f1ca209d87b18775800cddbc9aac220",
+      "sizeBytes": 656,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/frontend.test.mjs",
+      "gitBlobSha": "8df9320d6bcf081ace2dcd32b0bb3294757cc58d",
+      "sizeBytes": 7258,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/test_added_at.py",
+      "gitBlobSha": "4c3f9c2ce168e16b31511a31f7fb73f1fa60dffc",
+      "sizeBytes": 3370,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/test_age_policy.py",
+      "gitBlobSha": "0362008f008ef48246436cfb42c05dbb9d7b2842",
+      "sizeBytes": 3255,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/test_allegrow.py",
+      "gitBlobSha": "da1c156a0b5595823924818420069c60c3a66b95",
+      "sizeBytes": 7727,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/test_christmas_markets.py",
+      "gitBlobSha": "08f3e515479aa1b82cff98a4398a9820093e9ed8",
+      "sizeBytes": 3829,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/test_collection_coverage.py",
+      "gitBlobSha": "9a0ad200915129a65f5c85cc3e0fe1577b8f43e6",
+      "sizeBytes": 4958,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/test_database_audit.py",
+      "gitBlobSha": "31ba7fbb94da5c4c722322ce3e7a7f4c024ab15c",
+      "sizeBytes": 4189,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/test_deployment_changes.py",
+      "gitBlobSha": "e553831b08bbba4671e8cabef3f7b05499ea9a34",
+      "sizeBytes": 4276,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/test_eligibility.py",
+      "gitBlobSha": "f68bade2994168860b7b89ad8138fad92d449bd6",
+      "sizeBytes": 8611,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/test_knockknock.py",
+      "gitBlobSha": "351365a967bdf0f85da7c4d57c750e7e0361aa59",
+      "sizeBytes": 6104,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/test_maia.py",
+      "gitBlobSha": "35fa59f84d129ffa396ef1c9b0a153174cb7782c",
+      "sizeBytes": 9975,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/test_monitoring.py",
+      "gitBlobSha": "3a7645367da7a3cac9aa37e1795f667b880c4fed",
+      "sizeBytes": 6115,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/test_official_agendas.py",
+      "gitBlobSha": "6a631c39c9e4daae4e5f38338750e5cbb11b18a3",
+      "sizeBytes": 5597,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/test_outings.py",
+      "gitBlobSha": "aaf58f603c9430d760945356d05d6d1d9726f3a6",
+      "sizeBytes": 4582,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/test_playlab.py",
+      "gitBlobSha": "b5144e39cb4255467b97da7a689d023d578e226a",
+      "sizeBytes": 3294,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/test_playlab_programme.py",
+      "gitBlobSha": "8950500434069b862aae0105f0bc54ffc0f538c8",
+      "sizeBytes": 5133,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/test_playlab_updates.py",
+      "gitBlobSha": "63c9b683064d5011a0090e551d4ae2e044533876",
+      "sizeBytes": 7546,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/test_posters.py",
+      "gitBlobSha": "4ce9c99adc7e2bae27514a75f9844a0b63611faf",
+      "sizeBytes": 6381,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/test_source_health.py",
+      "gitBlobSha": "cf10bae8ca076ea42f76bc7d5f9d20bfbe1301e4",
+      "sizeBytes": 2827,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/test_telegram.py",
+      "gitBlobSha": "d4408abad9f6a2321ea557f6192b572852044805",
+      "sizeBytes": 5480,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/test_update.py",
+      "gitBlobSha": "47a14137e9182585db71f3492281c5406668a759",
+      "sizeBytes": 2304,
+      "mode": "100644"
+    },
+    {
+      "path": "vite.config.js",
+      "gitBlobSha": "798c58b078dd6ef1d57ee1d4dabab444409b954e",
+      "sizeBytes": 177,
+      "mode": "100644"
+    }
+  ]
+}

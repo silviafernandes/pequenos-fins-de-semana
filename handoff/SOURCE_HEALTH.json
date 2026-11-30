@@ -1,0 +1,599 @@
+{
+  "capturedFromRevision": "dcdc813c7ee2b5d6a5f9fa51599ab64d069aee37",
+  "dataUpdatedAt": "2026-11-30T22:30:31+00:00",
+  "scanStats": {
+    "sourcesOk": 28,
+    "sourcesFailed": 1,
+    "autoEvents": 0,
+    "collectionHealth": {
+      "review-needed": 7,
+      "partial": 6,
+      "discovery-only": 8,
+      "collected": 5,
+      "no-sessions": 2,
+      "unavailable": 1
+    }
+  },
+  "sources": {
+    "Bibliotecas de Matosinhos": {
+      "url": "https://www.bibliotecasearquivosmatosinhos.pt/",
+      "checkedAt": "2026-11-30T22:27:42+00:00",
+      "lastSuccessfulAt": "2026-11-30T22:27:42+00:00",
+      "ok": true,
+      "parsedSessions": 0,
+      "relevantLinks": 12,
+      "detailsChecked": 12,
+      "truncated": true,
+      "detailErrors": [
+        {
+          "url": "https://forms.gle/MJwXkm3eAViuvf1t8",
+          "error": "robots.txt unavailable: HTTP 400"
+        },
+        {
+          "url": "https://forms.gle/hhof78hVCNBKWyzT6",
+          "error": "robots.txt unavailable: HTTP 400"
+        }
+      ],
+      "posterCandidates": [
+        {
+          "pageUrl": "https://www.bibliotecasearquivosmatosinhos.pt/evento-44/oficinas-de-natal-2026-a-magia-do-natal",
+          "imageUrl": "https://www.bibliotecasearquivosmatosinhos.pt/thumbs/cmmatosinhos-cultura/uploads/content_image/image/4975/site_1150680_1_2500_2500.png",
+          "sha256": "e8ef6a872dbbed86bf5080d65ce98f008642823782ac82a3e7b1b880099ea942",
+          "status": "needs-review",
+          "reason": "Texto de imagem requer revisão; não confirma uma sessão",
+          "error": null,
+          "checkedAt": "2026-11-30T22:27:26.302823+00:00"
+        },
+        {
+          "pageUrl": "https://www.bibliotecasearquivosmatosinhos.pt/evento-44/oficinas-de-natal-2026-a-magia-do-natal",
+          "imageUrl": "https://www.bibliotecasearquivosmatosinhos.pt/imgcrop/cmmatosinhos-cultura/uploads/event/image/1322/site_1150680_1_1920_300.png",
+          "sha256": "a48b570cb85a0305c10622d2ea1cbc4c5dfcf3ea3544e829574fb1ae46a22ccb",
+          "status": "needs-review",
+          "reason": "Texto de imagem requer revisão; não confirma uma sessão",
+          "error": null,
+          "checkedAt": "2026-11-30T22:27:26.302823+00:00"
+        },
+        {
+          "pageUrl": "https://www.bibliotecasearquivosmatosinhos.pt/evento-44/bebeteca-magica-yoga-de-encantar-65",
+          "imageUrl": "https://www.bibliotecasearquivosmatosinhos.pt/thumbs/cmmatosinhos-cultura/uploads/content_image/image/4918/bebeteca_yoga_12_dez_1150x680px_1_2500_2500.jpg",
+          "sha256": "0c1009b490d4ec8ff24226304d10d85a900bacb1f8cc05e214607425b35501ce",
+          "status": "needs-review",
+          "reason": "Texto de imagem requer revisão; não confirma uma sessão",
+          "error": null,
+          "checkedAt": "2026-11-30T22:27:26.302823+00:00"
+        },
+        {
+          "pageUrl": "https://www.bibliotecasearquivosmatosinhos.pt/evento-44/bebeteca-magica-yoga-de-encantar-65",
+          "imageUrl": "https://www.bibliotecasearquivosmatosinhos.pt/imgcrop/cmmatosinhos-cultura/uploads/event/image/1309/bebeteca_yoga_12_dez_1150x680px_1_1920_300.jpg",
+          "sha256": "6368816d724251b5f9611c675bd5ea66877ebfabc765bce1cffd1e243f1fd28f",
+          "status": "needs-review",
+          "reason": "Texto de imagem requer revisão; não confirma uma sessão",
+          "error": null,
+          "checkedAt": "2026-11-30T22:27:26.302823+00:00"
+        }
+      ],
+      "collectionHealth": {
+        "status": "review-needed",
+        "reasons": [
+          "2 página(s) com erro",
+          "Consulta parcial; páginas rodam nas próximas recolhas",
+          "4 cartaz(es) por rever",
+          "0 sessão(ões) extraída(s) nesta recolha"
+        ]
+      }
+    },
+    "Bibliotecas do Porto": {
+      "url": "https://www.bibliotecasdoporto.pt/programa/",
+      "checkedAt": "2026-11-30T22:27:52+00:00",
+      "lastSuccessfulAt": "2026-11-30T22:27:52+00:00",
+      "ok": true,
+      "parsedSessions": 2,
+      "relevantLinks": 12,
+      "detailsChecked": 12,
+      "truncated": true,
+      "detailErrors": [],
+      "posterCandidates": [],
+      "collectionHealth": {
+        "status": "partial",
+        "reasons": [
+          "Consulta parcial; páginas rodam nas próximas recolhas",
+          "2 sessão(ões) extraída(s) nesta recolha"
+        ]
+      }
+    },
+    "Biblioteca da Maia": {
+      "url": "https://www.cm-maia.pt/viver/cultura/equipamentos-culturais/biblioteca/noticias-eventos",
+      "checkedAt": "2026-11-30T22:27:54+00:00",
+      "lastSuccessfulAt": "2026-11-30T22:27:54+00:00",
+      "ok": true,
+      "readMode": "maia-programmes",
+      "parsedSessions": 0,
+      "reviewNeeded": true,
+      "relevantLinks": 0,
+      "detailsChecked": 0,
+      "truncated": false,
+      "detailErrors": [],
+      "reviewCandidates": [
+        {
+          "title": "Uma História (de Natal) Cantata",
+          "reportedDayMonth": "06/12",
+          "start": "16:00",
+          "venue": "Auditório do Fórum da Maia",
+          "sourceProfileUrl": "https://www.instagram.com/bibliotecamaia/",
+          "observedAt": "2026-11-22",
+          "status": "needs-review",
+          "reason": "Cartaz partilhado pela utilizadora: confirmar o ano, a idade de admissão e a ligação da publicação antes de criar uma sessão."
+        }
+      ],
+      "collectionHealth": {
+        "status": "review-needed",
+        "reasons": [
+          "Necessita de revisão manual",
+          "0 sessão(ões) extraída(s) nesta recolha"
+        ]
+      }
+    },
+    "Bibliotecas de Gaia": {
+      "url": "https://www.cm-gaia.pt/",
+      "checkedAt": "2026-11-30T22:28:06+00:00",
+      "lastSuccessfulAt": "2026-11-30T22:28:06+00:00",
+      "ok": true,
+      "parsedSessions": 0,
+      "relevantLinks": 8,
+      "detailsChecked": 8,
+      "truncated": false,
+      "detailErrors": [],
+      "posterCandidates": [],
+      "collectionHealth": {
+        "status": "discovery-only",
+        "reasons": [
+          "0 sessão(ões) extraída(s) nesta recolha"
+        ]
+      }
+    },
+    "Oficina Josefina": {
+      "url": "https://www.oficinajosefina.com/beb%C3%A9s",
+      "checkedAt": "2026-11-30T22:28:07+00:00",
+      "lastSuccessfulAt": "2026-11-30T22:28:07+00:00",
+      "ok": true,
+      "parsedSessions": 4,
+      "relevantLinks": 2,
+      "detailsChecked": 2,
+      "truncated": false,
+      "detailErrors": [],
+      "posterCandidates": [],
+      "collectionHealth": {
+        "status": "collected",
+        "reasons": [
+          "4 sessão(ões) extraída(s) nesta recolha"
+        ]
+      }
+    },
+    "PlayLab Porto": {
+      "url": "https://playlabporto.beehiiv.com/",
+      "checkedAt": "2026-11-30T22:28:16+00:00",
+      "lastSuccessfulAt": "2026-11-30T22:28:16+00:00",
+      "ok": true,
+      "parsedSessions": 0,
+      "reviewedSessions": 4,
+      "liveSessions": 0,
+      "formStatus": "access-blocked",
+      "currentFormUrl": "https://docs.google.com/forms/d/e/1FAIpQLScd4N4mxUFYqP6l6kMYB6LvdyTCm4_Q5LGWyfWp5ekNYFtKSw/viewform",
+      "programmeChangePending": true,
+      "reviewNeeded": true,
+      "relevantLinks": 8,
+      "detailsChecked": 8,
+      "truncated": false,
+      "detailErrors": [
+        {
+          "url": "https://docs.google.com/forms/d/e/1FAIpQLScd4N4mxUFYqP6l6kMYB6LvdyTCm4_Q5LGWyfWp5ekNYFtKSw/viewform",
+          "error": "HTTPError: 401 Client Error: Unauthorized for url: https://docs.google.com/forms/d/e/1FAIpQLScd4N4mxUFYqP6l6kMYB6LvdyTCm4_Q5LGWyfWp5ekNYFtKSw"
+        }
+      ],
+      "posterCandidates": [],
+      "collectionHealth": {
+        "status": "review-needed",
+        "reasons": [
+          "1 página(s) com erro",
+          "Necessita de revisão manual",
+          "0 sessão(ões) extraída(s) nesta recolha"
+        ]
+      }
+    },
+    "Guli Family Club": {
+      "url": "https://www.guli.pt/actividades/",
+      "checkedAt": "2026-11-30T22:28:19+00:00",
+      "lastSuccessfulAt": "2026-11-30T22:28:19+00:00",
+      "ok": true,
+      "parsedSessions": 0,
+      "relevantLinks": 0,
+      "detailsChecked": 0,
+      "truncated": false,
+      "detailErrors": [],
+      "posterCandidates": [],
+      "collectionHealth": {
+        "status": "no-sessions",
+        "reasons": [
+          "0 sessão(ões) extraída(s) nesta recolha"
+        ]
+      }
+    },
+    "Casa da Música": {
+      "url": "https://casadamusica.com/agenda/",
+      "checkedAt": "2026-11-30T22:28:26+00:00",
+      "lastSuccessfulAt": "2026-11-30T22:28:26+00:00",
+      "ok": true,
+      "parsedSessions": 8,
+      "relevantLinks": 5,
+      "detailsChecked": 5,
+      "truncated": false,
+      "detailErrors": [],
+      "posterCandidates": [],
+      "collectionHealth": {
+        "status": "collected",
+        "reasons": [
+          "8 sessão(ões) extraída(s) nesta recolha"
+        ]
+      }
+    },
+    "Casa da Arquitetura": {
+      "url": "https://casadaarquitetura.pt/",
+      "checkedAt": "2026-11-30T22:28:32+00:00",
+      "lastSuccessfulAt": "2026-11-30T22:28:32+00:00",
+      "ok": true,
+      "parsedSessions": 0,
+      "relevantLinks": 6,
+      "detailsChecked": 6,
+      "truncated": false,
+      "detailErrors": [],
+      "posterCandidates": [],
+      "collectionHealth": {
+        "status": "discovery-only",
+        "reasons": [
+          "0 sessão(ões) extraída(s) nesta recolha"
+        ]
+      }
+    },
+    "Allegrow Kids": {
+      "url": "https://allegrowkids.pt/pt/",
+      "checkedAt": "2026-11-30T22:28:35+00:00",
+      "lastSuccessfulAt": "2026-11-30T22:28:35+00:00",
+      "ok": true,
+      "readMode": "public-json",
+      "eligibleSessions": 0,
+      "relevantLinks": 10,
+      "detailsChecked": 2,
+      "truncated": false,
+      "detailErrors": [],
+      "collectionHealth": {
+        "status": "discovery-only",
+        "reasons": [
+          "0 sessão(ões) elegível(eis) no catálogo público"
+        ]
+      }
+    },
+    "Pequenos Planos": {
+      "url": "https://pequenosplanos.pt/eventos",
+      "checkedAt": "2026-11-30T22:28:48+00:00",
+      "lastSuccessfulAt": "2026-11-30T22:28:48+00:00",
+      "ok": true,
+      "parsedSessions": 0,
+      "relevantLinks": 12,
+      "detailsChecked": 12,
+      "truncated": true,
+      "detailErrors": [],
+      "posterCandidates": [],
+      "collectionHealth": {
+        "status": "partial",
+        "reasons": [
+          "Consulta parcial; páginas rodam nas próximas recolhas",
+          "0 sessão(ões) extraída(s) nesta recolha"
+        ]
+      }
+    },
+    "Viral Agenda": {
+      "url": "https://www.viralagenda.com/pt/porto",
+      "checkedAt": "2026-11-30T22:28:56+00:00",
+      "lastSuccessfulAt": "2026-11-30T22:28:56+00:00",
+      "ok": true,
+      "parsedSessions": 0,
+      "relevantLinks": 8,
+      "detailsChecked": 8,
+      "truncated": false,
+      "detailErrors": [],
+      "posterCandidates": [],
+      "collectionHealth": {
+        "status": "discovery-only",
+        "reasons": [
+          "0 sessão(ões) extraída(s) nesta recolha"
+        ]
+      }
+    },
+    "Pumpkin": {
+      "url": "https://pumpkin.pt/agenda/",
+      "checkedAt": "2026-11-30T22:28:57+00:00",
+      "lastSuccessfulAt": "2026-11-29T17:46:52+00:00",
+      "ok": false,
+      "error": "HTTPError: 404 Client Error: Not Found for url: https://pumpkin.pt/agenda/",
+      "collectionHealth": {
+        "status": "unavailable",
+        "reasons": [
+          "HTTPError: 404 Client Error: Not Found for url: https://pumpkin.pt/agenda/"
+        ]
+      }
+    },
+    "Knock-Knock Family Club": {
+      "url": "https://www.knock-knock.pt/calendario",
+      "checkedAt": "2026-11-30T22:29:00+00:00",
+      "lastSuccessfulAt": "2026-11-30T22:29:00+00:00",
+      "ok": true,
+      "readMode": "public-calendar",
+      "parsedSessions": 0,
+      "reviewNeeded": false,
+      "calendarStatus": "no-upcoming-sessions",
+      "detailErrors": [],
+      "collectionHealth": {
+        "status": "no-sessions",
+        "reasons": [
+          "0 sessão(ões) extraída(s) nesta recolha"
+        ]
+      }
+    },
+    "SEA LIFE Porto": {
+      "url": "https://www.visitsealife.com/porto/en/plan-your-visit/before-you-visit/opening-hours/",
+      "checkedAt": "2026-11-30T22:27:26.302823+00:00",
+      "lastSuccessfulAt": "2026-11-30T22:27:26.302823+00:00",
+      "ok": true,
+      "readMode": "family-outings",
+      "reviewNeeded": false,
+      "detailErrors": [],
+      "collectionHealth": {
+        "status": "collected",
+        "reasons": [
+          "1 passeio(s) verificado(s)"
+        ]
+      }
+    },
+    "Maia · Mercadinho de Natal": {
+      "url": "https://visitmaia.pt/public/eventos/mercadinho-de-natal-maia-natal-2026",
+      "checkedAt": "2026-11-30T22:27:26.302823+00:00",
+      "lastSuccessfulAt": "2026-11-30T22:27:26.302823+00:00",
+      "ok": true,
+      "readMode": "family-outings",
+      "reviewNeeded": false,
+      "detailErrors": [],
+      "collectionHealth": {
+        "status": "collected",
+        "reasons": [
+          "1 passeio(s) verificado(s)"
+        ]
+      }
+    },
+    "Matosinhos · Mercado de Natal": {
+      "url": "https://www.andarte.pt/",
+      "checkedAt": "2026-11-30T22:27:26.302823+00:00",
+      "ok": true,
+      "readMode": "family-outings",
+      "reviewNeeded": true,
+      "detailErrors": [],
+      "collectionHealth": {
+        "status": "review-needed",
+        "reasons": [
+          "Necessita de revisão manual",
+          "0 passeio(s) verificado(s)"
+        ]
+      }
+    },
+    "Zoo da Maia": {
+      "url": "https://www.zoodamaia.pt/sobre-o-zoo/horarios/index.html",
+      "checkedAt": "2026-11-30T22:27:26.302823+00:00",
+      "ok": true,
+      "readMode": "family-outings",
+      "reviewNeeded": true,
+      "detailErrors": [],
+      "collectionHealth": {
+        "status": "review-needed",
+        "reasons": [
+          "Necessita de revisão manual",
+          "0 passeio(s) verificado(s)"
+        ]
+      }
+    },
+    "Câmara de Matosinhos · Agenda": {
+      "url": "https://www.cm-matosinhos.pt/municipio/agenda",
+      "checkedAt": "2026-11-30T22:29:20+00:00",
+      "lastSuccessfulAt": "2026-11-30T22:29:20+00:00",
+      "ok": true,
+      "parsedSessions": 0,
+      "relevantLinks": 12,
+      "detailsChecked": 12,
+      "truncated": true,
+      "detailErrors": [],
+      "posterCandidates": [],
+      "collectionHealth": {
+        "status": "partial",
+        "reasons": [
+          "Consulta parcial; páginas rodam nas próximas recolhas",
+          "0 sessão(ões) extraída(s) nesta recolha"
+        ]
+      }
+    },
+    "Porto · Ágora": {
+      "url": "https://www.agoraporto.pt/noticias",
+      "checkedAt": "2026-11-30T22:29:25+00:00",
+      "lastSuccessfulAt": "2026-11-30T22:29:25+00:00",
+      "ok": true,
+      "parsedSessions": 0,
+      "relevantLinks": 4,
+      "detailsChecked": 4,
+      "truncated": false,
+      "detailErrors": [],
+      "posterCandidates": [],
+      "collectionHealth": {
+        "status": "discovery-only",
+        "reasons": [
+          "0 sessão(ões) extraída(s) nesta recolha"
+        ]
+      }
+    },
+    "Serralves · Agenda": {
+      "url": "https://www.serralves.pt/agenda-serralves/",
+      "checkedAt": "2026-11-30T22:29:35+00:00",
+      "lastSuccessfulAt": "2026-11-30T22:29:35+00:00",
+      "ok": true,
+      "parsedSessions": 0,
+      "relevantLinks": 12,
+      "detailsChecked": 12,
+      "truncated": true,
+      "detailErrors": [],
+      "posterCandidates": [],
+      "collectionHealth": {
+        "status": "partial",
+        "reasons": [
+          "Consulta parcial; páginas rodam nas próximas recolhas",
+          "0 sessão(ões) extraída(s) nesta recolha"
+        ]
+      }
+    },
+    "Museu do Porto · Agenda": {
+      "url": "https://museudoporto.pt/agenda/",
+      "checkedAt": "2026-11-30T22:29:48+00:00",
+      "lastSuccessfulAt": "2026-11-30T22:29:48+00:00",
+      "ok": true,
+      "parsedSessions": 0,
+      "relevantLinks": 12,
+      "detailsChecked": 12,
+      "truncated": false,
+      "detailErrors": [],
+      "posterCandidates": [],
+      "collectionHealth": {
+        "status": "discovery-only",
+        "reasons": [
+          "0 sessão(ões) extraída(s) nesta recolha"
+        ]
+      }
+    },
+    "MHNC-UP · Agenda e famílias": {
+      "url": "https://mhnc.up.pt/pt/eventos/index.php",
+      "checkedAt": "2026-11-30T22:29:55+00:00",
+      "lastSuccessfulAt": "2026-11-30T22:29:55+00:00",
+      "ok": true,
+      "parsedSessions": 0,
+      "relevantLinks": 7,
+      "detailsChecked": 7,
+      "truncated": false,
+      "detailErrors": [],
+      "posterCandidates": [],
+      "collectionHealth": {
+        "status": "discovery-only",
+        "reasons": [
+          "0 sessão(ões) extraída(s) nesta recolha"
+        ]
+      }
+    },
+    "Serralves · Mercado de Natal": {
+      "url": "https://www.serralves.pt/atividades-serralves/0512-mercado-de-natal-de-serralves/",
+      "checkedAt": "2026-11-30T22:27:26.302823+00:00",
+      "ok": true,
+      "readMode": "family-outings",
+      "reviewNeeded": true,
+      "detailErrors": [],
+      "collectionHealth": {
+        "status": "review-needed",
+        "reasons": [
+          "Necessita de revisão manual",
+          "0 passeio(s) verificado(s)"
+        ]
+      }
+    },
+    "Mercado Ferreira Borges · Natal": {
+      "url": "https://www.agenda-porto.pt/evento/mercado-de-natal-1793352501535/",
+      "checkedAt": "2026-11-30T22:27:26.302823+00:00",
+      "ok": true,
+      "readMode": "family-outings",
+      "reviewNeeded": true,
+      "detailErrors": [],
+      "collectionHealth": {
+        "status": "review-needed",
+        "reasons": [
+          "Necessita de revisão manual",
+          "0 passeio(s) verificado(s)"
+        ]
+      }
+    },
+    "Porto · Agenda Famílias": {
+      "url": "https://www.agenda-porto.pt/seccao/familias/",
+      "checkedAt": "2026-11-30T22:30:09+00:00",
+      "lastSuccessfulAt": "2026-11-30T22:30:09+00:00",
+      "ok": true,
+      "parsedSessions": 0,
+      "relevantLinks": 12,
+      "detailsChecked": 12,
+      "truncated": true,
+      "detailErrors": [],
+      "posterCandidates": [],
+      "collectionHealth": {
+        "status": "partial",
+        "reasons": [
+          "Consulta parcial; páginas rodam nas próximas recolhas",
+          "0 sessão(ões) extraída(s) nesta recolha"
+        ]
+      }
+    },
+    "Matosinhos · Cultura": {
+      "url": "https://www.culturamatosinhos.pt/eventos-9",
+      "checkedAt": "2026-11-30T22:30:22+00:00",
+      "lastSuccessfulAt": "2026-11-30T22:30:22+00:00",
+      "ok": true,
+      "parsedSessions": 0,
+      "relevantLinks": 12,
+      "detailsChecked": 12,
+      "truncated": true,
+      "detailErrors": [],
+      "posterCandidates": [],
+      "collectionHealth": {
+        "status": "partial",
+        "reasons": [
+          "Consulta parcial; páginas rodam nas próximas recolhas",
+          "0 sessão(ões) extraída(s) nesta recolha"
+        ]
+      }
+    },
+    "Maia · Agenda Cultural": {
+      "url": "https://www.cm-maia.pt/viver/cultura/noticias-e-eventos",
+      "checkedAt": "2026-11-30T22:30:26+00:00",
+      "lastSuccessfulAt": "2026-11-30T22:30:26+00:00",
+      "ok": true,
+      "parsedSessions": 0,
+      "relevantLinks": 4,
+      "detailsChecked": 4,
+      "truncated": false,
+      "detailErrors": [],
+      "posterCandidates": [],
+      "collectionHealth": {
+        "status": "discovery-only",
+        "reasons": [
+          "0 sessão(ões) extraída(s) nesta recolha"
+        ]
+      }
+    },
+    "Maia · Visit Maia": {
+      "url": "https://visitmaia.pt/public/eventos",
+      "checkedAt": "2026-11-30T22:30:31+00:00",
+      "lastSuccessfulAt": "2026-11-30T22:30:31+00:00",
+      "ok": true,
+      "parsedSessions": 1,
+      "relevantLinks": 4,
+      "detailsChecked": 4,
+      "truncated": false,
+      "detailErrors": [],
+      "posterCandidates": [],
+      "collectionHealth": {
+        "status": "collected",
+        "reasons": [
+          "1 sessão(ões) extraída(s) nesta recolha"
+        ]
+      }
+    }
+  }
+}
