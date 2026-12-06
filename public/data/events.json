@@ -1,117 +1,9 @@
 {
-  "updatedAt": "2026-12-05T17:58:32+00:00",
-  "lastSuccessfulScan": "2026-12-05T17:58:32+00:00",
+  "updatedAt": "2026-12-06T17:53:11+00:00",
+  "lastSuccessfulScan": "2026-12-06T17:53:11+00:00",
   "origin": "CTT Correios de 4 Caminhos, Senhora da Hora, Matosinhos",
   "windowDays": 42,
   "events": [
-    {
-      "id": "auto-75b573082adb8",
-      "title": "Histórias em movimento: Yoga e contos para bebés",
-      "date": "2026-12-05",
-      "start": "16:00",
-      "end": "16:40",
-      "minMonths": 6,
-      "maxMonths": 36,
-      "ageText": "bebés 6 aos 36 meses",
-      "price": "10 € (bilhete é válido para um bebé e dois acompanhantes)",
-      "venue": "Biblioteca Municipal da Maia · Sala do Conto",
-      "area": "Maia",
-      "category": "Bibliotecas",
-      "kind": "Evento publicado",
-      "description": "bebés 6 aos 36 meses",
-      "bookingUrl": null,
-      "sourceUrl": "https://www.cm-maia.pt/viver/cultura/noticias-e-eventos/evento-12/agenda-biblioteca-municipal-da-maia-dez-26",
-      "sourceName": "Biblioteca da Maia",
-      "imageUrl": null,
-      "status": "unverified",
-      "openingAt": null,
-      "capacity": null,
-      "indoor": true,
-      "confidence": "structured-listing",
-      "evidence": "Sessão lida no bloco próprio do programa mensal oficial; vagas por confirmar.",
-      "evidenceDate": "2026-12-05",
-      "discoveredAt": "2026-12-05T17:55:45+00:00",
-      "sourceType": "maia-monthly-programme",
-      "priority": 48,
-      "sessionEvidence": {
-        "date": "2026-12-05",
-        "start": "16:00",
-        "end": "16:40",
-        "minMonths": 6,
-        "maxMonths": 36,
-        "venue": "Biblioteca Municipal da Maia · Sala do Conto",
-        "sourceUrl": "https://www.cm-maia.pt/viver/cultura/noticias-e-eventos/evento-12/agenda-biblioteca-municipal-da-maia-dez-26",
-        "checkedAt": "2026-12-05T17:55:11.283480+00:00",
-        "kind": "official-programme"
-      },
-      "validationStatus": "verified",
-      "validationReasons": [],
-      "addedAt": "2026-12-03T11:26:47.628281+00:00",
-      "distanceKm": 5.7003,
-      "distanceWithinRadius": true,
-      "venueId": "biblioteca-maia",
-      "geo": {
-        "latitude": 41.234501,
-        "longitude": -8.623152,
-        "coordinateSourceUrl": "https://www.visitmaia.pt/public/produtos-turisticos/biblioteca-municipal-dr-jose-vieira-de-carvalho",
-        "originId": "ctt-4-caminhos",
-        "method": "straight-line"
-      }
-    },
-    {
-      "id": "auto-344126272f2bd",
-      "title": "Histórias em movimento: Yoga e contos para bebés",
-      "date": "2026-12-05",
-      "start": "17:00",
-      "end": "17:40",
-      "minMonths": 6,
-      "maxMonths": 36,
-      "ageText": "bebés 6 aos 36 meses",
-      "price": "10 € (bilhete é válido para um bebé e dois acompanhantes)",
-      "venue": "Biblioteca Municipal da Maia · Sala do Conto",
-      "area": "Maia",
-      "category": "Bibliotecas",
-      "kind": "Evento publicado",
-      "description": "bebés 6 aos 36 meses",
-      "bookingUrl": null,
-      "sourceUrl": "https://www.cm-maia.pt/viver/cultura/noticias-e-eventos/evento-12/agenda-biblioteca-municipal-da-maia-dez-26",
-      "sourceName": "Biblioteca da Maia",
-      "imageUrl": null,
-      "status": "unverified",
-      "openingAt": null,
-      "capacity": null,
-      "indoor": true,
-      "confidence": "structured-listing",
-      "evidence": "Sessão lida no bloco próprio do programa mensal oficial; vagas por confirmar.",
-      "evidenceDate": "2026-12-05",
-      "discoveredAt": "2026-12-05T17:55:45+00:00",
-      "sourceType": "maia-monthly-programme",
-      "priority": 48,
-      "sessionEvidence": {
-        "date": "2026-12-05",
-        "start": "17:00",
-        "end": "17:40",
-        "minMonths": 6,
-        "maxMonths": 36,
-        "venue": "Biblioteca Municipal da Maia · Sala do Conto",
-        "sourceUrl": "https://www.cm-maia.pt/viver/cultura/noticias-e-eventos/evento-12/agenda-biblioteca-municipal-da-maia-dez-26",
-        "checkedAt": "2026-12-05T17:55:11.283480+00:00",
-        "kind": "official-programme"
-      },
-      "validationStatus": "verified",
-      "validationReasons": [],
-      "addedAt": "2026-12-03T11:26:47.628281+00:00",
-      "distanceKm": 5.7003,
-      "distanceWithinRadius": true,
-      "venueId": "biblioteca-maia",
-      "geo": {
-        "latitude": 41.234501,
-        "longitude": -8.623152,
-        "coordinateSourceUrl": "https://www.visitmaia.pt/public/produtos-turisticos/biblioteca-municipal-dr-jose-vieira-de-carvalho",
-        "originId": "ctt-4-caminhos",
-        "method": "straight-line"
-      }
-    },
     {
       "id": "luz-06",
       "title": "Experimentar Luzes",
@@ -137,8 +29,8 @@
       "indoor": null,
       "confidence": "structured-official",
       "evidence": "Dados estruturados do evento; vagas não confirmadas.",
-      "evidenceDate": "2026-12-05",
-      "discoveredAt": "2026-12-05T17:55:46+00:00",
+      "evidenceDate": "2026-12-06",
+      "discoveredAt": "2026-12-06T17:51:01+00:00",
       "sourceType": "auto-jsonld",
       "priority": 48,
       "validationStatus": "verified",
@@ -151,7 +43,7 @@
         "maxMonths": 36,
         "venue": "Oficina Josefina",
         "sourceUrl": "https://www.oficinajosefina.com/beb%C3%A9s",
-        "checkedAt": "2026-12-05T17:55:11.283480+00:00",
+        "checkedAt": "2026-12-06T17:50:20.597999+00:00",
         "kind": "official-programme"
       },
       "addedAt": "2026-11-10T11:41:22+00:00",
@@ -192,7 +84,7 @@
       "confidence": "reviewed-programme",
       "evidence": "Programa do formulário revisto a partir de imagem partilhada. Vagas e alterações posteriores por confirmar.",
       "evidenceDate": "2026-11-16",
-      "discoveredAt": "2026-12-05T17:58:32+00:00",
+      "discoveredAt": "2026-12-06T17:53:11+00:00",
       "sourceType": "playlab-programme",
       "priority": 48,
       "sessionEvidence": {
@@ -249,8 +141,8 @@
       "indoor": null,
       "confidence": "structured-listing",
       "evidence": "Dia, hora e local no calendário publicado pelo Visit Maia; admissão verificada nas informações do próprio evento. Vagas por confirmar.",
-      "evidenceDate": "2026-12-05",
-      "discoveredAt": "2026-12-05T17:58:29+00:00",
+      "evidenceDate": "2026-12-06",
+      "discoveredAt": "2026-12-06T17:53:09+00:00",
       "sourceType": "visitmaia-calendar",
       "priority": 48,
       "validationStatus": "verified",
@@ -264,7 +156,7 @@
         "maxMonths": 216,
         "venue": "Praça Dr. José Vieira de Carvalho",
         "sourceUrl": "https://visitmaia.pt/public/eventos/parada-de-natal-maia-natal-2026",
-        "checkedAt": "2026-12-05T17:55:11.283480+00:00",
+        "checkedAt": "2026-12-06T17:50:20.597999+00:00",
         "kind": "official-published-calendar",
         "admission": "all-ages",
         "ageText": "* Para todas as idades e acessos para pessoas com mobilidade condicionada e carrinhos de bebé."
@@ -306,7 +198,7 @@
       "confidence": "reviewed-programme",
       "evidence": "Programa do formulário revisto a partir de imagem partilhada. Vagas e alterações posteriores por confirmar.",
       "evidenceDate": "2026-11-16",
-      "discoveredAt": "2026-12-05T17:58:32+00:00",
+      "discoveredAt": "2026-12-06T17:53:11+00:00",
       "sourceType": "playlab-programme",
       "priority": 48,
       "sessionEvidence": {
@@ -364,7 +256,7 @@
       "confidence": "reviewed-programme",
       "evidence": "Programa do formulário revisto a partir de imagem partilhada. Vagas e alterações posteriores por confirmar.",
       "evidenceDate": "2026-11-16",
-      "discoveredAt": "2026-12-05T17:58:32+00:00",
+      "discoveredAt": "2026-12-06T17:53:11+00:00",
       "sourceType": "playlab-programme",
       "priority": 48,
       "sessionEvidence": {
@@ -421,8 +313,8 @@
       "indoor": true,
       "confidence": "structured-listing",
       "evidence": "Dados estruturados do evento; vagas não confirmadas.",
-      "evidenceDate": "2026-12-05",
-      "discoveredAt": "2026-12-05T17:56:06+00:00",
+      "evidenceDate": "2026-12-06",
+      "discoveredAt": "2026-12-06T17:51:16+00:00",
       "sourceType": "auto-jsonld",
       "priority": 48,
       "sessionEvidence": {
@@ -433,7 +325,7 @@
         "maxMonths": 72,
         "venue": "Casa da Música · Sala Ensaio 2",
         "sourceUrl": "https://casadamusica.com/event/som-de-ca-e-de-la/",
-        "checkedAt": "2026-12-05T17:55:11.283480+00:00",
+        "checkedAt": "2026-12-06T17:50:20.597999+00:00",
         "kind": "official-programme"
       },
       "validationStatus": "verified",
@@ -441,12 +333,12 @@
       "addedAt": "2026-11-10T11:41:30+00:00",
       "settingEvidence": {
         "sourceUrl": "https://casadamusica.com/event/som-de-ca-e-de-la/",
-        "checkedAt": "2026-12-05T17:55:11.283480+00:00",
+        "checkedAt": "2026-12-06T17:50:20.597999+00:00",
         "text": "Sala Ensaio 2"
       },
       "bookingEvidence": {
         "sourceUrl": "https://casadamusica.com/event/som-de-ca-e-de-la/",
-        "checkedAt": "2026-12-05T17:55:11.283480+00:00",
+        "checkedAt": "2026-12-06T17:50:20.597999+00:00",
         "kind": "official-purchase-interface"
       },
       "distanceKm": 3.6685,
@@ -486,7 +378,7 @@
       "confidence": "reviewed-programme",
       "evidence": "Programa do formulário revisto a partir de imagem partilhada. Vagas e alterações posteriores por confirmar.",
       "evidenceDate": "2026-11-16",
-      "discoveredAt": "2026-12-05T17:58:32+00:00",
+      "discoveredAt": "2026-12-06T17:53:11+00:00",
       "sourceType": "playlab-programme",
       "priority": 48,
       "sessionEvidence": {
@@ -543,8 +435,8 @@
       "indoor": true,
       "confidence": "structured-listing",
       "evidence": "Dados estruturados do evento; vagas não confirmadas.",
-      "evidenceDate": "2026-12-05",
-      "discoveredAt": "2026-12-05T17:56:07+00:00",
+      "evidenceDate": "2026-12-06",
+      "discoveredAt": "2026-12-06T17:51:17+00:00",
       "sourceType": "auto-jsonld",
       "priority": 48,
       "sessionEvidence": {
@@ -555,17 +447,17 @@
         "maxMonths": 72,
         "venue": "Casa da Música · Sala Ensaio 2",
         "sourceUrl": "https://casadamusica.com/event/som-de-ca-e-de-la/?selected_session=55806",
-        "checkedAt": "2026-12-05T17:55:11.283480+00:00",
+        "checkedAt": "2026-12-06T17:50:20.597999+00:00",
         "kind": "official-programme"
       },
       "settingEvidence": {
         "sourceUrl": "https://casadamusica.com/event/som-de-ca-e-de-la/?selected_session=55806",
-        "checkedAt": "2026-12-05T17:55:11.283480+00:00",
+        "checkedAt": "2026-12-06T17:50:20.597999+00:00",
         "text": "Sala Ensaio 2"
       },
       "bookingEvidence": {
         "sourceUrl": "https://casadamusica.com/event/som-de-ca-e-de-la/?selected_session=55806",
-        "checkedAt": "2026-12-05T17:55:11.283480+00:00",
+        "checkedAt": "2026-12-06T17:50:20.597999+00:00",
         "kind": "official-purchase-interface"
       },
       "validationStatus": "verified",
@@ -607,8 +499,8 @@
       "indoor": true,
       "confidence": "structured-listing",
       "evidence": "Dados estruturados do evento; vagas não confirmadas.",
-      "evidenceDate": "2026-12-05",
-      "discoveredAt": "2026-12-05T17:56:06+00:00",
+      "evidenceDate": "2026-12-06",
+      "discoveredAt": "2026-12-06T17:51:16+00:00",
       "sourceType": "auto-jsonld",
       "priority": 48,
       "sessionEvidence": {
@@ -619,7 +511,7 @@
         "maxMonths": 72,
         "venue": "Casa da Música · Sala Ensaio 2",
         "sourceUrl": "https://casadamusica.com/event/som-de-ca-e-de-la/",
-        "checkedAt": "2026-12-05T17:55:11.283480+00:00",
+        "checkedAt": "2026-12-06T17:50:20.597999+00:00",
         "kind": "official-programme"
       },
       "validationStatus": "verified",
@@ -627,12 +519,12 @@
       "addedAt": "2026-11-10T11:41:30+00:00",
       "settingEvidence": {
         "sourceUrl": "https://casadamusica.com/event/som-de-ca-e-de-la/",
-        "checkedAt": "2026-12-05T17:55:11.283480+00:00",
+        "checkedAt": "2026-12-06T17:50:20.597999+00:00",
         "text": "Sala Ensaio 2"
       },
       "bookingEvidence": {
         "sourceUrl": "https://casadamusica.com/event/som-de-ca-e-de-la/",
-        "checkedAt": "2026-12-05T17:55:11.283480+00:00",
+        "checkedAt": "2026-12-06T17:50:20.597999+00:00",
         "kind": "official-purchase-interface"
       },
       "distanceKm": 3.6685,
@@ -671,8 +563,8 @@
       "indoor": true,
       "confidence": "structured-listing",
       "evidence": "Dados estruturados do evento; vagas não confirmadas.",
-      "evidenceDate": "2026-12-05",
-      "discoveredAt": "2026-12-05T17:56:07+00:00",
+      "evidenceDate": "2026-12-06",
+      "discoveredAt": "2026-12-06T17:51:17+00:00",
       "sourceType": "auto-jsonld",
       "priority": 48,
       "sessionEvidence": {
@@ -683,17 +575,17 @@
         "maxMonths": 72,
         "venue": "Casa da Música · Sala Ensaio 2",
         "sourceUrl": "https://casadamusica.com/event/som-de-ca-e-de-la/?selected_session=55806",
-        "checkedAt": "2026-12-05T17:55:11.283480+00:00",
+        "checkedAt": "2026-12-06T17:50:20.597999+00:00",
         "kind": "official-programme"
       },
       "settingEvidence": {
         "sourceUrl": "https://casadamusica.com/event/som-de-ca-e-de-la/?selected_session=55806",
-        "checkedAt": "2026-12-05T17:55:11.283480+00:00",
+        "checkedAt": "2026-12-06T17:50:20.597999+00:00",
         "text": "Sala Ensaio 2"
       },
       "bookingEvidence": {
         "sourceUrl": "https://casadamusica.com/event/som-de-ca-e-de-la/?selected_session=55806",
-        "checkedAt": "2026-12-05T17:55:11.283480+00:00",
+        "checkedAt": "2026-12-06T17:50:20.597999+00:00",
         "kind": "official-purchase-interface"
       },
       "validationStatus": "verified",
@@ -735,8 +627,8 @@
       "indoor": true,
       "confidence": "structured-listing",
       "evidence": "Dados estruturados do evento; vagas não confirmadas.",
-      "evidenceDate": "2026-12-05",
-      "discoveredAt": "2026-12-05T17:55:35+00:00",
+      "evidenceDate": "2026-12-06",
+      "discoveredAt": "2026-12-06T17:50:40+00:00",
       "sourceType": "auto-jsonld",
       "priority": 48,
       "sessionEvidence": {
@@ -747,7 +639,7 @@
         "maxMonths": 36,
         "venue": "Biblioteca Municipal Almeida Garrett",
         "sourceUrl": "https://www.bibliotecasdoporto.pt/evento/papi-opus-8-espetaculo/",
-        "checkedAt": "2026-12-05T17:55:11.283480+00:00",
+        "checkedAt": "2026-12-06T17:50:20.597999+00:00",
         "kind": "official-programme",
         "contextSourceUrl": "https://www.bibliotecasdoporto.pt/evento/nano-mini-micro-festival-para-a-infancia-do-porto/"
       },
@@ -756,7 +648,7 @@
       "addedAt": "2026-11-10T11:41:08+00:00",
       "settingEvidence": {
         "sourceUrl": "https://www.bibliotecasdoporto.pt/evento/papi-opus-8-espetaculo/",
-        "checkedAt": "2026-12-05T17:55:11.283480+00:00",
+        "checkedAt": "2026-12-06T17:50:20.597999+00:00",
         "text": "Auditório da Biblioteca Municipal Almeida Garrett"
       },
       "registrationMethod": "in-person-ticket",
@@ -797,8 +689,8 @@
       "indoor": true,
       "confidence": "structured-listing",
       "evidence": "Dados estruturados do evento; vagas não confirmadas.",
-      "evidenceDate": "2026-12-05",
-      "discoveredAt": "2026-12-05T17:55:35+00:00",
+      "evidenceDate": "2026-12-06",
+      "discoveredAt": "2026-12-06T17:50:40+00:00",
       "sourceType": "auto-jsonld",
       "priority": 48,
       "sessionEvidence": {
@@ -809,7 +701,7 @@
         "maxMonths": 36,
         "venue": "Biblioteca Municipal Almeida Garrett",
         "sourceUrl": "https://www.bibliotecasdoporto.pt/evento/papi-opus-8-espetaculo/",
-        "checkedAt": "2026-12-05T17:55:11.283480+00:00",
+        "checkedAt": "2026-12-06T17:50:20.597999+00:00",
         "kind": "official-programme",
         "contextSourceUrl": "https://www.bibliotecasdoporto.pt/evento/nano-mini-micro-festival-para-a-infancia-do-porto/"
       },
@@ -818,7 +710,7 @@
       "addedAt": "2026-11-10T11:41:08+00:00",
       "settingEvidence": {
         "sourceUrl": "https://www.bibliotecasdoporto.pt/evento/papi-opus-8-espetaculo/",
-        "checkedAt": "2026-12-05T17:55:11.283480+00:00",
+        "checkedAt": "2026-12-06T17:50:20.597999+00:00",
         "text": "Auditório da Biblioteca Municipal Almeida Garrett"
       },
       "registrationMethod": "in-person-ticket",
@@ -859,8 +751,8 @@
       "indoor": true,
       "confidence": "structured-listing",
       "evidence": "Dados estruturados do evento; vagas não confirmadas.",
-      "evidenceDate": "2026-12-05",
-      "discoveredAt": "2026-12-05T17:56:06+00:00",
+      "evidenceDate": "2026-12-06",
+      "discoveredAt": "2026-12-06T17:51:16+00:00",
       "sourceType": "auto-jsonld",
       "priority": 48,
       "sessionEvidence": {
@@ -871,7 +763,7 @@
         "maxMonths": 72,
         "venue": "Casa da Música · Sala Ensaio 2",
         "sourceUrl": "https://casadamusica.com/event/som-de-ca-e-de-la/",
-        "checkedAt": "2026-12-05T17:55:11.283480+00:00",
+        "checkedAt": "2026-12-06T17:50:20.597999+00:00",
         "kind": "official-programme"
       },
       "validationStatus": "verified",
@@ -879,12 +771,12 @@
       "addedAt": "2026-11-10T11:41:30+00:00",
       "settingEvidence": {
         "sourceUrl": "https://casadamusica.com/event/som-de-ca-e-de-la/",
-        "checkedAt": "2026-12-05T17:55:11.283480+00:00",
+        "checkedAt": "2026-12-06T17:50:20.597999+00:00",
         "text": "Sala Ensaio 2"
       },
       "bookingEvidence": {
         "sourceUrl": "https://casadamusica.com/event/som-de-ca-e-de-la/",
-        "checkedAt": "2026-12-05T17:55:11.283480+00:00",
+        "checkedAt": "2026-12-06T17:50:20.597999+00:00",
         "kind": "official-purchase-interface"
       },
       "distanceKm": 3.6685,
@@ -923,8 +815,8 @@
       "indoor": null,
       "confidence": "structured-official",
       "evidence": "Dados estruturados do evento; vagas não confirmadas.",
-      "evidenceDate": "2026-12-05",
-      "discoveredAt": "2026-12-05T17:55:46+00:00",
+      "evidenceDate": "2026-12-06",
+      "discoveredAt": "2026-12-06T17:51:01+00:00",
       "sourceType": "auto-jsonld",
       "priority": 48,
       "validationStatus": "verified",
@@ -937,7 +829,7 @@
         "maxMonths": 36,
         "venue": "Oficina Josefina",
         "sourceUrl": "https://www.oficinajosefina.com/beb%C3%A9s",
-        "checkedAt": "2026-12-05T17:55:11.283480+00:00",
+        "checkedAt": "2026-12-06T17:50:20.597999+00:00",
         "kind": "official-programme"
       },
       "addedAt": "2026-11-10T11:41:22+00:00",
@@ -977,8 +869,8 @@
       "indoor": true,
       "confidence": "structured-listing",
       "evidence": "Dados estruturados do evento; vagas não confirmadas.",
-      "evidenceDate": "2026-12-05",
-      "discoveredAt": "2026-12-05T17:56:07+00:00",
+      "evidenceDate": "2026-12-06",
+      "discoveredAt": "2026-12-06T17:51:17+00:00",
       "sourceType": "auto-jsonld",
       "priority": 48,
       "sessionEvidence": {
@@ -989,17 +881,17 @@
         "maxMonths": 72,
         "venue": "Casa da Música · Sala Ensaio 2",
         "sourceUrl": "https://casadamusica.com/event/som-de-ca-e-de-la/?selected_session=55806",
-        "checkedAt": "2026-12-05T17:55:11.283480+00:00",
+        "checkedAt": "2026-12-06T17:50:20.597999+00:00",
         "kind": "official-programme"
       },
       "settingEvidence": {
         "sourceUrl": "https://casadamusica.com/event/som-de-ca-e-de-la/?selected_session=55806",
-        "checkedAt": "2026-12-05T17:55:11.283480+00:00",
+        "checkedAt": "2026-12-06T17:50:20.597999+00:00",
         "text": "Sala Ensaio 2"
       },
       "bookingEvidence": {
         "sourceUrl": "https://casadamusica.com/event/som-de-ca-e-de-la/?selected_session=55806",
-        "checkedAt": "2026-12-05T17:55:11.283480+00:00",
+        "checkedAt": "2026-12-06T17:50:20.597999+00:00",
         "kind": "official-purchase-interface"
       },
       "validationStatus": "verified",
@@ -1041,8 +933,8 @@
       "indoor": true,
       "confidence": "structured-listing",
       "evidence": "Dados estruturados do evento; vagas não confirmadas.",
-      "evidenceDate": "2026-12-05",
-      "discoveredAt": "2026-12-05T17:56:06+00:00",
+      "evidenceDate": "2026-12-06",
+      "discoveredAt": "2026-12-06T17:51:16+00:00",
       "sourceType": "auto-jsonld",
       "priority": 48,
       "sessionEvidence": {
@@ -1053,7 +945,7 @@
         "maxMonths": 72,
         "venue": "Casa da Música · Sala Ensaio 2",
         "sourceUrl": "https://casadamusica.com/event/som-de-ca-e-de-la/",
-        "checkedAt": "2026-12-05T17:55:11.283480+00:00",
+        "checkedAt": "2026-12-06T17:50:20.597999+00:00",
         "kind": "official-programme"
       },
       "validationStatus": "verified",
@@ -1061,12 +953,12 @@
       "addedAt": "2026-11-10T11:41:30+00:00",
       "settingEvidence": {
         "sourceUrl": "https://casadamusica.com/event/som-de-ca-e-de-la/",
-        "checkedAt": "2026-12-05T17:55:11.283480+00:00",
+        "checkedAt": "2026-12-06T17:50:20.597999+00:00",
         "text": "Sala Ensaio 2"
       },
       "bookingEvidence": {
         "sourceUrl": "https://casadamusica.com/event/som-de-ca-e-de-la/",
-        "checkedAt": "2026-12-05T17:55:11.283480+00:00",
+        "checkedAt": "2026-12-06T17:50:20.597999+00:00",
         "kind": "official-purchase-interface"
       },
       "distanceKm": 3.6685,
@@ -1105,8 +997,8 @@
       "indoor": true,
       "confidence": "structured-listing",
       "evidence": "Dados estruturados do evento; vagas não confirmadas.",
-      "evidenceDate": "2026-12-05",
-      "discoveredAt": "2026-12-05T17:56:07+00:00",
+      "evidenceDate": "2026-12-06",
+      "discoveredAt": "2026-12-06T17:51:17+00:00",
       "sourceType": "auto-jsonld",
       "priority": 48,
       "sessionEvidence": {
@@ -1117,17 +1009,17 @@
         "maxMonths": 72,
         "venue": "Casa da Música · Sala Ensaio 2",
         "sourceUrl": "https://casadamusica.com/event/som-de-ca-e-de-la/?selected_session=55806",
-        "checkedAt": "2026-12-05T17:55:11.283480+00:00",
+        "checkedAt": "2026-12-06T17:50:20.597999+00:00",
         "kind": "official-programme"
       },
       "settingEvidence": {
         "sourceUrl": "https://casadamusica.com/event/som-de-ca-e-de-la/?selected_session=55806",
-        "checkedAt": "2026-12-05T17:55:11.283480+00:00",
+        "checkedAt": "2026-12-06T17:50:20.597999+00:00",
         "text": "Sala Ensaio 2"
       },
       "bookingEvidence": {
         "sourceUrl": "https://casadamusica.com/event/som-de-ca-e-de-la/?selected_session=55806",
-        "checkedAt": "2026-12-05T17:55:11.283480+00:00",
+        "checkedAt": "2026-12-06T17:50:20.597999+00:00",
         "kind": "official-purchase-interface"
       },
       "validationStatus": "verified",
@@ -1169,8 +1061,8 @@
       "indoor": null,
       "confidence": "structured-official",
       "evidence": "Dados estruturados do evento; vagas não confirmadas.",
-      "evidenceDate": "2026-12-05",
-      "discoveredAt": "2026-12-05T17:55:46+00:00",
+      "evidenceDate": "2026-12-06",
+      "discoveredAt": "2026-12-06T17:51:01+00:00",
       "sourceType": "auto-jsonld",
       "priority": 48,
       "sessionEvidence": {
@@ -1181,7 +1073,7 @@
         "maxMonths": 36,
         "venue": "Oficina Josefina",
         "sourceUrl": "https://www.oficinajosefina.com/beb%C3%A9s",
-        "checkedAt": "2026-12-05T17:55:11.283480+00:00",
+        "checkedAt": "2026-12-06T17:50:20.597999+00:00",
         "kind": "official-programme"
       },
       "validationStatus": "verified",
@@ -1223,8 +1115,8 @@
       "indoor": null,
       "confidence": "structured-official",
       "evidence": "Dados estruturados do evento; vagas não confirmadas.",
-      "evidenceDate": "2026-12-05",
-      "discoveredAt": "2026-12-05T17:55:46+00:00",
+      "evidenceDate": "2026-12-06",
+      "discoveredAt": "2026-12-06T17:51:01+00:00",
       "sourceType": "auto-jsonld",
       "priority": 48,
       "sessionEvidence": {
@@ -1235,7 +1127,7 @@
         "maxMonths": 36,
         "venue": "Oficina Josefina",
         "sourceUrl": "https://www.oficinajosefina.com/beb%C3%A9s",
-        "checkedAt": "2026-12-05T17:55:11.283480+00:00",
+        "checkedAt": "2026-12-06T17:50:20.597999+00:00",
         "kind": "official-programme"
       },
       "validationStatus": "verified",
@@ -1277,8 +1169,8 @@
       "indoor": null,
       "confidence": "structured-official",
       "evidence": "Dados estruturados do evento; vagas não confirmadas.",
-      "evidenceDate": "2026-12-05",
-      "discoveredAt": "2026-12-05T17:55:46+00:00",
+      "evidenceDate": "2026-12-06",
+      "discoveredAt": "2026-12-06T17:51:01+00:00",
       "sourceType": "auto-jsonld",
       "priority": 48,
       "sessionEvidence": {
@@ -1289,7 +1181,7 @@
         "maxMonths": 36,
         "venue": "Oficina Josefina",
         "sourceUrl": "https://www.oficinajosefina.com/beb%C3%A9s",
-        "checkedAt": "2026-12-05T17:55:11.283480+00:00",
+        "checkedAt": "2026-12-06T17:50:20.597999+00:00",
         "kind": "official-programme"
       },
       "validationStatus": "verified",
@@ -2448,6 +2340,7 @@
       "priority": 48,
       "validationStatus": "pending",
       "validationReasons": [
+        "Fora dos próximos fins de semana",
         "Sessão sem evidência específica"
       ],
       "distanceKm": 6.3544,
@@ -2497,8 +2390,101 @@
       "validationStatus": "pending",
       "validationReasons": [
         "Local exato por verificar",
+        "Fora dos próximos fins de semana",
         "Sessão sem evidência específica"
       ]
+    },
+    {
+      "id": "auto-75b573082adb8",
+      "title": "Histórias em movimento: Yoga e contos para bebés",
+      "date": "2026-12-05",
+      "start": "16:00",
+      "end": "16:40",
+      "minMonths": 6,
+      "maxMonths": 36,
+      "ageText": "bebés 6 aos 36 meses",
+      "price": "10 € (bilhete é válido para um bebé e dois acompanhantes)",
+      "venue": "Biblioteca Municipal da Maia · Sala do Conto",
+      "area": "Maia",
+      "category": "Bibliotecas",
+      "kind": "Evento publicado",
+      "description": "bebés 6 aos 36 meses",
+      "bookingUrl": null,
+      "sourceUrl": "https://www.cm-maia.pt/viver/cultura/noticias-e-eventos/evento-12/agenda-biblioteca-municipal-da-maia-dez-26",
+      "sourceName": "Biblioteca da Maia",
+      "imageUrl": null,
+      "status": "unverified",
+      "openingAt": null,
+      "capacity": null,
+      "indoor": true,
+      "confidence": "structured-listing",
+      "evidence": "Sessão lida no bloco próprio do programa mensal oficial; vagas por confirmar.",
+      "evidenceDate": "2026-12-05",
+      "discoveredAt": "2026-12-05T17:55:45+00:00",
+      "sourceType": "maia-monthly-programme",
+      "priority": 48,
+      "validationStatus": "pending",
+      "validationReasons": [
+        "Fora dos próximos fins de semana",
+        "Sessão sem evidência específica"
+      ],
+      "addedAt": "2026-12-03T11:26:47.628281+00:00",
+      "distanceKm": 5.7003,
+      "distanceWithinRadius": true,
+      "venueId": "biblioteca-maia",
+      "geo": {
+        "latitude": 41.234501,
+        "longitude": -8.623152,
+        "coordinateSourceUrl": "https://www.visitmaia.pt/public/produtos-turisticos/biblioteca-municipal-dr-jose-vieira-de-carvalho",
+        "originId": "ctt-4-caminhos",
+        "method": "straight-line"
+      }
+    },
+    {
+      "id": "auto-344126272f2bd",
+      "title": "Histórias em movimento: Yoga e contos para bebés",
+      "date": "2026-12-05",
+      "start": "17:00",
+      "end": "17:40",
+      "minMonths": 6,
+      "maxMonths": 36,
+      "ageText": "bebés 6 aos 36 meses",
+      "price": "10 € (bilhete é válido para um bebé e dois acompanhantes)",
+      "venue": "Biblioteca Municipal da Maia · Sala do Conto",
+      "area": "Maia",
+      "category": "Bibliotecas",
+      "kind": "Evento publicado",
+      "description": "bebés 6 aos 36 meses",
+      "bookingUrl": null,
+      "sourceUrl": "https://www.cm-maia.pt/viver/cultura/noticias-e-eventos/evento-12/agenda-biblioteca-municipal-da-maia-dez-26",
+      "sourceName": "Biblioteca da Maia",
+      "imageUrl": null,
+      "status": "unverified",
+      "openingAt": null,
+      "capacity": null,
+      "indoor": true,
+      "confidence": "structured-listing",
+      "evidence": "Sessão lida no bloco próprio do programa mensal oficial; vagas por confirmar.",
+      "evidenceDate": "2026-12-05",
+      "discoveredAt": "2026-12-05T17:55:45+00:00",
+      "sourceType": "maia-monthly-programme",
+      "priority": 48,
+      "validationStatus": "pending",
+      "validationReasons": [
+        "Fora dos próximos fins de semana",
+        "Sessão sem evidência específica"
+      ],
+      "addedAt": "2026-12-03T11:26:47.628281+00:00",
+      "distanceKm": 5.7003,
+      "distanceWithinRadius": true,
+      "venueId": "biblioteca-maia",
+      "geo": {
+        "latitude": 41.234501,
+        "longitude": -8.623152,
+        "coordinateSourceUrl": "https://www.visitmaia.pt/public/produtos-turisticos/biblioteca-municipal-dr-jose-vieira-de-carvalho",
+        "originId": "ctt-4-caminhos",
+        "method": "straight-line"
+      }
     },
     {
       "id": "auto-306d8002e8996",
@@ -2569,8 +2555,8 @@
       "indoor": null,
       "confidence": "structured-listing",
       "evidence": "Dados estruturados do evento; vagas não confirmadas.",
-      "evidenceDate": "2026-12-05",
-      "discoveredAt": "2026-12-05T17:56:20+00:00",
+      "evidenceDate": "2026-12-06",
+      "discoveredAt": "2026-12-06T17:51:28+00:00",
       "sourceType": "allegrow-public",
       "priority": 48,
       "sessionEvidence": {
@@ -2581,7 +2567,7 @@
         "maxMonths": 84,
         "venue": "Academia Infância — Avenida da Rosa, 30, Porto",
         "sourceUrl": "https://allegrowkids.pt/pt/activities/6befefbe-830b-4cf4-937d-587678e356c9",
-        "checkedAt": "2026-12-05T17:55:11.283480+00:00",
+        "checkedAt": "2026-12-06T17:50:20.597999+00:00",
         "kind": "provider-booking",
         "partnerId": "2269ba42-d4f3-47ff-954d-305633a92d4e",
         "address": "Avenida da Rosa, 30",
@@ -2733,8 +2719,8 @@
   ],
   "excludedEvents": [],
   "eligibilitySummary": {
-    "published": 22,
-    "pending": 29,
+    "published": 20,
+    "pending": 31,
     "outsideRadius": 0
   },
   "radiusKm": 15,
@@ -2747,8 +2733,8 @@
       "category": "Natureza",
       "description": "Aquário para todas as idades. Menores de 16 anos acompanhados por um adulto. Compra de bilhetes sujeita às condições do aquário.",
       "weekendHours": "Sábados e domingos: 10:00–19:00 · última entrada às 18:15.",
-      "validFrom": "2026-12-05",
-      "validUntil": "2027-01-19",
+      "validFrom": "2026-12-06",
+      "validUntil": "2027-01-20",
       "periodLabel": "Horário habitual de fim de semana",
       "price": "Bilhetes pagos · preço por confirmar",
       "bookingUrl": "https://www.visitsealife.com/porto/visitar/bilhetes-e-passes/bilhetes/",
@@ -2761,7 +2747,7 @@
         "https://www.visitsealife.com/porto/en/plan-your-visit/before-you-visit/opening-hours/",
         "https://www.visitsealife.com/porto/encontrar/informacoes/ajuda/"
       ],
-      "checkedAt": "2026-12-05T17:55:11.283480+00:00",
+      "checkedAt": "2026-12-06T17:50:20.597999+00:00",
       "sourceType": "official-outing",
       "sourceName": "SEA LIFE Porto",
       "distanceKm": 3.6866,
@@ -2795,7 +2781,7 @@
       "evidenceUrls": [
         "https://visitmaia.pt/public/eventos/mercadinho-de-natal-maia-natal-2026"
       ],
-      "checkedAt": "2026-12-05T17:55:11.283480+00:00",
+      "checkedAt": "2026-12-06T17:50:20.597999+00:00",
       "sourceType": "official-outing",
       "sourceName": "Maia · Mercadinho de Natal",
       "distanceKm": 5.5892,
