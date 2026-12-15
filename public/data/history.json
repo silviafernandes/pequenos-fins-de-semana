@@ -167,18 +167,18 @@
       "lastChecked": "2026-11-09T22:59:16+00:00"
     }
   },
-  "lastRun": "2026-12-14T00:51:19+00:00",
+  "lastRun": "2026-12-15T06:36:22+00:00",
   "scanStats": {
-    "sourcesOk": 27,
-    "sourcesFailed": 2,
+    "sourcesOk": 28,
+    "sourcesFailed": 1,
     "autoEvents": 0,
     "collectionHealth": {
+      "partial": 9,
       "review-needed": 7,
-      "partial": 7,
-      "unavailable": 2,
-      "collected": 4,
-      "no-sessions": 1,
-      "discovery-only": 8
+      "discovery-only": 7,
+      "collected": 3,
+      "no-sessions": 2,
+      "unavailable": 1
     }
   },
   "programmeWatch": {
@@ -198,7 +198,7 @@
         ],
         "agendaRevision": "1793359484204"
       },
-      "checkedAt": "2026-12-14T00:48:09.589722+00:00",
+      "checkedAt": "2026-12-15T06:33:40.206893+00:00",
       "changedAt": "2026-11-22T09:24:41.868641+00:00",
       "changeReasons": [
         "Nova newsletter publicada"
@@ -230,8 +230,8 @@
     "scripts/telegram_alerts.py": "ab22e638b6edf8e8854271a351df9294a6bccfcc7d2b0b5f05816f4214d0cbda",
     "scripts/update.py": "7ab45076ca8f59553556f4727fbc0e0317fc55838343a500950008041b88f4a2"
   },
-  "collectionEventsDigest": "0b68a0f9ab7627c533236f421f91184a6ea568be26cb6795e52c14a0b455008f",
-  "collectionDiscoveriesDigest": "1970363194b02bf6b5b1043650d28762c93e2047d4f91d9e4b4fd5288018e6d9",
+  "collectionEventsDigest": "9ed659326b2ec1a4e7c8c663612a5edb224df12e62e17e86c43f2f6b851fc68c",
+  "collectionDiscoveriesDigest": "b768f2c0a4f3227ce1a63a955262b88dc23ab1140d400db2ba0f43705aaa1ce6",
   "programmeChanges": [
     {
       "source": "PlayLab Porto",
@@ -242,5 +242,5 @@
       "url": "https://sites.google.com/view/playlabporto/agenda"
     }
   ],
-  "collectionHistoryDigest": "e803054d8aa8c771e992db2b8097cbc339efdcdac7abba3e34c8b68d5890cbc7"
+  "collectionHistoryDigest": "481e3b5d9bdb8f99ed8227cad020642ade7a626f2713523eedcbde2eca7db643"
 }
