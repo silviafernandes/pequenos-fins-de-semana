@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-16T04:20:22+00:00",
-  "lastSuccessfulScan": "2026-12-16T04:20:22+00:00",
+  "updatedAt": "2026-12-16T19:28:25+00:00",
+  "lastSuccessfulScan": "2026-12-16T19:28:25+00:00",
   "origin": "CTT Correios de 4 Caminhos, Senhora da Hora, Matosinhos",
   "windowDays": 42,
   "events": [
@@ -30,7 +30,7 @@
       "confidence": "structured-listing",
       "evidence": "Dados estruturados do evento; vagas não confirmadas.",
       "evidenceDate": "2026-12-16",
-      "discoveredAt": "2026-12-16T04:19:53+00:00",
+      "discoveredAt": "2026-12-16T19:28:05+00:00",
       "sourceType": "auto-jsonld",
       "priority": 48,
       "sessionEvidence": {
@@ -41,7 +41,7 @@
         "maxMonths": 36,
         "venue": "Biblioteca Municipal Almeida Garrett",
         "sourceUrl": "https://www.bibliotecasdoporto.pt/evento/papi-opus-8-espetaculo/",
-        "checkedAt": "2026-12-16T04:17:02.100890+00:00",
+        "checkedAt": "2026-12-16T19:25:15.588239+00:00",
         "kind": "official-programme",
         "contextSourceUrl": "https://www.bibliotecasdoporto.pt/evento/nano-mini-micro-festival-para-a-infancia-do-porto/"
       },
@@ -50,7 +50,7 @@
       "addedAt": "2026-11-10T11:41:08+00:00",
       "settingEvidence": {
         "sourceUrl": "https://www.bibliotecasdoporto.pt/evento/papi-opus-8-espetaculo/",
-        "checkedAt": "2026-12-16T04:17:02.100890+00:00",
+        "checkedAt": "2026-12-16T19:25:15.588239+00:00",
         "text": "Auditório da Biblioteca Municipal Almeida Garrett"
       },
       "registrationMethod": "in-person-ticket",
@@ -92,7 +92,7 @@
       "confidence": "structured-listing",
       "evidence": "Dados estruturados do evento; vagas não confirmadas.",
       "evidenceDate": "2026-12-16",
-      "discoveredAt": "2026-12-16T04:19:53+00:00",
+      "discoveredAt": "2026-12-16T19:28:05+00:00",
       "sourceType": "auto-jsonld",
       "priority": 48,
       "sessionEvidence": {
@@ -103,7 +103,7 @@
         "maxMonths": 36,
         "venue": "Biblioteca Municipal Almeida Garrett",
         "sourceUrl": "https://www.bibliotecasdoporto.pt/evento/papi-opus-8-espetaculo/",
-        "checkedAt": "2026-12-16T04:17:02.100890+00:00",
+        "checkedAt": "2026-12-16T19:25:15.588239+00:00",
         "kind": "official-programme",
         "contextSourceUrl": "https://www.bibliotecasdoporto.pt/evento/nano-mini-micro-festival-para-a-infancia-do-porto/"
       },
@@ -112,7 +112,7 @@
       "addedAt": "2026-11-10T11:41:08+00:00",
       "settingEvidence": {
         "sourceUrl": "https://www.bibliotecasdoporto.pt/evento/papi-opus-8-espetaculo/",
-        "checkedAt": "2026-12-16T04:17:02.100890+00:00",
+        "checkedAt": "2026-12-16T19:25:15.588239+00:00",
         "text": "Auditório da Biblioteca Municipal Almeida Garrett"
       },
       "registrationMethod": "in-person-ticket",
@@ -154,7 +154,7 @@
       "confidence": "structured-listing",
       "evidence": "Dados estruturados do evento; vagas não confirmadas.",
       "evidenceDate": "2026-12-16",
-      "discoveredAt": "2026-12-16T04:17:55+00:00",
+      "discoveredAt": "2026-12-16T19:26:12+00:00",
       "sourceType": "auto-jsonld",
       "priority": 48,
       "sessionEvidence": {
@@ -165,7 +165,7 @@
         "maxMonths": 72,
         "venue": "Casa da Música · Sala Ensaio 2",
         "sourceUrl": "https://casadamusica.com/event/som-de-ca-e-de-la/",
-        "checkedAt": "2026-12-16T04:17:02.100890+00:00",
+        "checkedAt": "2026-12-16T19:25:15.588239+00:00",
         "kind": "official-programme"
       },
       "validationStatus": "verified",
@@ -173,12 +173,12 @@
       "addedAt": "2026-11-10T11:41:30+00:00",
       "settingEvidence": {
         "sourceUrl": "https://casadamusica.com/event/som-de-ca-e-de-la/",
-        "checkedAt": "2026-12-16T04:17:02.100890+00:00",
+        "checkedAt": "2026-12-16T19:25:15.588239+00:00",
         "text": "Sala Ensaio 2"
       },
       "bookingEvidence": {
         "sourceUrl": "https://casadamusica.com/event/som-de-ca-e-de-la/",
-        "checkedAt": "2026-12-16T04:17:02.100890+00:00",
+        "checkedAt": "2026-12-16T19:25:15.588239+00:00",
         "kind": "official-purchase-interface"
       },
       "distanceKm": 3.6685,
@@ -218,7 +218,7 @@
       "confidence": "structured-official",
       "evidence": "Dados estruturados do evento; vagas não confirmadas.",
       "evidenceDate": "2026-12-16",
-      "discoveredAt": "2026-12-16T04:17:35+00:00",
+      "discoveredAt": "2026-12-16T19:25:57+00:00",
       "sourceType": "auto-jsonld",
       "priority": 48,
       "validationStatus": "verified",
@@ -231,7 +231,7 @@
         "maxMonths": 36,
         "venue": "Oficina Josefina",
         "sourceUrl": "https://www.oficinajosefina.com/beb%C3%A9s",
-        "checkedAt": "2026-12-16T04:17:02.100890+00:00",
+        "checkedAt": "2026-12-16T19:25:15.588239+00:00",
         "kind": "official-programme"
       },
       "addedAt": "2026-11-10T11:41:22+00:00",
@@ -272,7 +272,7 @@
       "confidence": "structured-listing",
       "evidence": "Dados estruturados do evento; vagas não confirmadas.",
       "evidenceDate": "2026-12-16",
-      "discoveredAt": "2026-12-16T04:17:56+00:00",
+      "discoveredAt": "2026-12-16T19:26:13+00:00",
       "sourceType": "auto-jsonld",
       "priority": 48,
       "sessionEvidence": {
@@ -283,17 +283,17 @@
         "maxMonths": 72,
         "venue": "Casa da Música · Sala Ensaio 2",
         "sourceUrl": "https://casadamusica.com/event/som-de-ca-e-de-la/?selected_session=55806",
-        "checkedAt": "2026-12-16T04:17:02.100890+00:00",
+        "checkedAt": "2026-12-16T19:25:15.588239+00:00",
         "kind": "official-programme"
       },
       "settingEvidence": {
         "sourceUrl": "https://casadamusica.com/event/som-de-ca-e-de-la/?selected_session=55806",
-        "checkedAt": "2026-12-16T04:17:02.100890+00:00",
+        "checkedAt": "2026-12-16T19:25:15.588239+00:00",
         "text": "Sala Ensaio 2"
       },
       "bookingEvidence": {
         "sourceUrl": "https://casadamusica.com/event/som-de-ca-e-de-la/?selected_session=55806",
-        "checkedAt": "2026-12-16T04:17:02.100890+00:00",
+        "checkedAt": "2026-12-16T19:25:15.588239+00:00",
         "kind": "official-purchase-interface"
       },
       "validationStatus": "verified",
@@ -336,7 +336,7 @@
       "confidence": "structured-listing",
       "evidence": "Dados estruturados do evento; vagas não confirmadas.",
       "evidenceDate": "2026-12-16",
-      "discoveredAt": "2026-12-16T04:17:55+00:00",
+      "discoveredAt": "2026-12-16T19:26:12+00:00",
       "sourceType": "auto-jsonld",
       "priority": 48,
       "sessionEvidence": {
@@ -347,7 +347,7 @@
         "maxMonths": 72,
         "venue": "Casa da Música · Sala Ensaio 2",
         "sourceUrl": "https://casadamusica.com/event/som-de-ca-e-de-la/",
-        "checkedAt": "2026-12-16T04:17:02.100890+00:00",
+        "checkedAt": "2026-12-16T19:25:15.588239+00:00",
         "kind": "official-programme"
       },
       "validationStatus": "verified",
@@ -355,12 +355,12 @@
       "addedAt": "2026-11-10T11:41:30+00:00",
       "settingEvidence": {
         "sourceUrl": "https://casadamusica.com/event/som-de-ca-e-de-la/",
-        "checkedAt": "2026-12-16T04:17:02.100890+00:00",
+        "checkedAt": "2026-12-16T19:25:15.588239+00:00",
         "text": "Sala Ensaio 2"
       },
       "bookingEvidence": {
         "sourceUrl": "https://casadamusica.com/event/som-de-ca-e-de-la/",
-        "checkedAt": "2026-12-16T04:17:02.100890+00:00",
+        "checkedAt": "2026-12-16T19:25:15.588239+00:00",
         "kind": "official-purchase-interface"
       },
       "distanceKm": 3.6685,
@@ -400,7 +400,7 @@
       "confidence": "structured-listing",
       "evidence": "Dados estruturados do evento; vagas não confirmadas.",
       "evidenceDate": "2026-12-16",
-      "discoveredAt": "2026-12-16T04:17:56+00:00",
+      "discoveredAt": "2026-12-16T19:26:13+00:00",
       "sourceType": "auto-jsonld",
       "priority": 48,
       "sessionEvidence": {
@@ -411,17 +411,17 @@
         "maxMonths": 72,
         "venue": "Casa da Música · Sala Ensaio 2",
         "sourceUrl": "https://casadamusica.com/event/som-de-ca-e-de-la/?selected_session=55806",
-        "checkedAt": "2026-12-16T04:17:02.100890+00:00",
+        "checkedAt": "2026-12-16T19:25:15.588239+00:00",
         "kind": "official-programme"
       },
       "settingEvidence": {
         "sourceUrl": "https://casadamusica.com/event/som-de-ca-e-de-la/?selected_session=55806",
-        "checkedAt": "2026-12-16T04:17:02.100890+00:00",
+        "checkedAt": "2026-12-16T19:25:15.588239+00:00",
         "text": "Sala Ensaio 2"
       },
       "bookingEvidence": {
         "sourceUrl": "https://casadamusica.com/event/som-de-ca-e-de-la/?selected_session=55806",
-        "checkedAt": "2026-12-16T04:17:02.100890+00:00",
+        "checkedAt": "2026-12-16T19:25:15.588239+00:00",
         "kind": "official-purchase-interface"
       },
       "validationStatus": "verified",
@@ -464,7 +464,7 @@
       "confidence": "structured-official",
       "evidence": "Dados estruturados do evento; vagas não confirmadas.",
       "evidenceDate": "2026-12-16",
-      "discoveredAt": "2026-12-16T04:17:35+00:00",
+      "discoveredAt": "2026-12-16T19:25:57+00:00",
       "sourceType": "auto-jsonld",
       "priority": 48,
       "sessionEvidence": {
@@ -475,7 +475,7 @@
         "maxMonths": 36,
         "venue": "Oficina Josefina",
         "sourceUrl": "https://www.oficinajosefina.com/beb%C3%A9s",
-        "checkedAt": "2026-12-16T04:17:02.100890+00:00",
+        "checkedAt": "2026-12-16T19:25:15.588239+00:00",
         "kind": "official-programme"
       },
       "validationStatus": "verified",
@@ -518,7 +518,7 @@
       "confidence": "structured-official",
       "evidence": "Dados estruturados do evento; vagas não confirmadas.",
       "evidenceDate": "2026-12-16",
-      "discoveredAt": "2026-12-16T04:17:35+00:00",
+      "discoveredAt": "2026-12-16T19:25:57+00:00",
       "sourceType": "auto-jsonld",
       "priority": 48,
       "sessionEvidence": {
@@ -529,7 +529,7 @@
         "maxMonths": 36,
         "venue": "Oficina Josefina",
         "sourceUrl": "https://www.oficinajosefina.com/beb%C3%A9s",
-        "checkedAt": "2026-12-16T04:17:02.100890+00:00",
+        "checkedAt": "2026-12-16T19:25:15.588239+00:00",
         "kind": "official-programme"
       },
       "validationStatus": "verified",
@@ -572,7 +572,7 @@
       "confidence": "structured-official",
       "evidence": "Dados estruturados do evento; vagas não confirmadas.",
       "evidenceDate": "2026-12-16",
-      "discoveredAt": "2026-12-16T04:17:35+00:00",
+      "discoveredAt": "2026-12-16T19:25:57+00:00",
       "sourceType": "auto-jsonld",
       "priority": 48,
       "sessionEvidence": {
@@ -583,7 +583,7 @@
         "maxMonths": 36,
         "venue": "Oficina Josefina",
         "sourceUrl": "https://www.oficinajosefina.com/beb%C3%A9s",
-        "checkedAt": "2026-12-16T04:17:02.100890+00:00",
+        "checkedAt": "2026-12-16T19:25:15.588239+00:00",
         "kind": "official-programme"
       },
       "validationStatus": "verified",
@@ -626,7 +626,7 @@
       "confidence": "structured-official",
       "evidence": "Dados estruturados do evento; vagas não confirmadas.",
       "evidenceDate": "2026-12-16",
-      "discoveredAt": "2026-12-16T04:17:35+00:00",
+      "discoveredAt": "2026-12-16T19:25:57+00:00",
       "sourceType": "auto-jsonld",
       "priority": 48,
       "sessionEvidence": {
@@ -637,7 +637,7 @@
         "maxMonths": 36,
         "venue": "Oficina Josefina",
         "sourceUrl": "https://www.oficinajosefina.com/beb%C3%A9s",
-        "checkedAt": "2026-12-16T04:17:02.100890+00:00",
+        "checkedAt": "2026-12-16T19:25:15.588239+00:00",
         "kind": "official-programme"
       },
       "validationStatus": "verified",
@@ -2708,7 +2708,7 @@
         "https://www.visitsealife.com/porto/en/plan-your-visit/before-you-visit/opening-hours/",
         "https://www.visitsealife.com/porto/encontrar/informacoes/ajuda/"
       ],
-      "checkedAt": "2026-12-16T04:17:02.100890+00:00",
+      "checkedAt": "2026-12-16T19:25:15.588239+00:00",
       "sourceType": "official-outing",
       "sourceName": "SEA LIFE Porto",
       "distanceKm": 3.6866,
@@ -2742,7 +2742,7 @@
       "evidenceUrls": [
         "https://visitmaia.pt/public/eventos/mercadinho-de-natal-maia-natal-2026"
       ],
-      "checkedAt": "2026-12-16T04:17:02.100890+00:00",
+      "checkedAt": "2026-12-16T19:25:15.588239+00:00",
       "sourceType": "official-outing",
       "sourceName": "Maia · Mercadinho de Natal",
       "distanceKm": 5.5892,
