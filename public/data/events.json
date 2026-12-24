@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-23T16:35:03+00:00",
-  "lastSuccessfulScan": "2026-12-23T16:35:03+00:00",
+  "updatedAt": "2026-12-24T16:28:43+00:00",
+  "lastSuccessfulScan": "2026-12-24T16:28:43+00:00",
   "origin": "CTT Correios de 4 Caminhos, Senhora da Hora, Matosinhos",
   "windowDays": 42,
   "events": [
@@ -29,8 +29,8 @@
       "indoor": null,
       "confidence": "structured-official",
       "evidence": "Dados estruturados do evento; vagas não confirmadas.",
-      "evidenceDate": "2026-12-23",
-      "discoveredAt": "2026-12-23T16:32:27+00:00",
+      "evidenceDate": "2026-12-24",
+      "discoveredAt": "2026-12-24T16:26:27+00:00",
       "sourceType": "auto-jsonld",
       "priority": 48,
       "sessionEvidence": {
@@ -41,7 +41,7 @@
         "maxMonths": 36,
         "venue": "Oficina Josefina",
         "sourceUrl": "https://www.oficinajosefina.com/beb%C3%A9s",
-        "checkedAt": "2026-12-23T16:31:40.772223+00:00",
+        "checkedAt": "2026-12-24T16:25:58.570329+00:00",
         "kind": "official-programme"
       },
       "validationStatus": "verified",
@@ -83,8 +83,8 @@
       "indoor": null,
       "confidence": "structured-official",
       "evidence": "Dados estruturados do evento; vagas não confirmadas.",
-      "evidenceDate": "2026-12-23",
-      "discoveredAt": "2026-12-23T16:32:27+00:00",
+      "evidenceDate": "2026-12-24",
+      "discoveredAt": "2026-12-24T16:26:27+00:00",
       "sourceType": "auto-jsonld",
       "priority": 48,
       "sessionEvidence": {
@@ -95,7 +95,7 @@
         "maxMonths": 36,
         "venue": "Oficina Josefina",
         "sourceUrl": "https://www.oficinajosefina.com/beb%C3%A9s",
-        "checkedAt": "2026-12-23T16:31:40.772223+00:00",
+        "checkedAt": "2026-12-24T16:25:58.570329+00:00",
         "kind": "official-programme"
       },
       "validationStatus": "verified",
@@ -137,8 +137,8 @@
       "indoor": null,
       "confidence": "structured-official",
       "evidence": "Dados estruturados do evento; vagas não confirmadas.",
-      "evidenceDate": "2026-12-23",
-      "discoveredAt": "2026-12-23T16:32:27+00:00",
+      "evidenceDate": "2026-12-24",
+      "discoveredAt": "2026-12-24T16:26:27+00:00",
       "sourceType": "auto-jsonld",
       "priority": 48,
       "sessionEvidence": {
@@ -149,7 +149,7 @@
         "maxMonths": 36,
         "venue": "Oficina Josefina",
         "sourceUrl": "https://www.oficinajosefina.com/beb%C3%A9s",
-        "checkedAt": "2026-12-23T16:31:40.772223+00:00",
+        "checkedAt": "2026-12-24T16:25:58.570329+00:00",
         "kind": "official-programme"
       },
       "validationStatus": "verified",
@@ -191,8 +191,8 @@
       "indoor": null,
       "confidence": "structured-official",
       "evidence": "Dados estruturados do evento; vagas não confirmadas.",
-      "evidenceDate": "2026-12-23",
-      "discoveredAt": "2026-12-23T16:32:27+00:00",
+      "evidenceDate": "2026-12-24",
+      "discoveredAt": "2026-12-24T16:26:27+00:00",
       "sourceType": "auto-jsonld",
       "priority": 48,
       "sessionEvidence": {
@@ -203,7 +203,7 @@
         "maxMonths": 36,
         "venue": "Oficina Josefina",
         "sourceUrl": "https://www.oficinajosefina.com/beb%C3%A9s",
-        "checkedAt": "2026-12-23T16:31:40.772223+00:00",
+        "checkedAt": "2026-12-24T16:25:58.570329+00:00",
         "kind": "official-programme"
       },
       "validationStatus": "verified",
@@ -219,6 +219,60 @@
         "originId": "ctt-4-caminhos",
         "method": "straight-line"
       }
+    },
+    {
+      "id": "auto-2a36f0ba9ed1a",
+      "title": "Experimentar Luzes",
+      "date": "2027-02-07",
+      "start": "10:00",
+      "end": "10:50",
+      "minMonths": 12,
+      "maxMonths": 36,
+      "ageText": "12–36 meses",
+      "price": "22 EUR",
+      "venue": "Oficina Josefina",
+      "area": "Porto",
+      "category": "Outras",
+      "kind": "Evento publicado",
+      "description": "Oficina sensorial para bebés de 12 meses a 3 anos",
+      "bookingUrl": null,
+      "sourceUrl": "https://www.oficinajosefina.com/beb%C3%A9s",
+      "sourceName": "Oficina Josefina",
+      "imageUrl": null,
+      "status": "unverified",
+      "openingAt": null,
+      "capacity": null,
+      "indoor": null,
+      "confidence": "structured-official",
+      "evidence": "Dados estruturados do evento; vagas não confirmadas.",
+      "evidenceDate": "2026-12-24",
+      "discoveredAt": "2026-12-24T16:26:27+00:00",
+      "sourceType": "auto-jsonld",
+      "priority": 48,
+      "sessionEvidence": {
+        "date": "2027-02-07",
+        "start": "10:00",
+        "end": "10:50",
+        "minMonths": 12,
+        "maxMonths": 36,
+        "venue": "Oficina Josefina",
+        "sourceUrl": "https://www.oficinajosefina.com/beb%C3%A9s",
+        "checkedAt": "2026-12-24T16:25:58.570329+00:00",
+        "kind": "official-programme"
+      },
+      "distanceKm": 6.3544,
+      "distanceWithinRadius": true,
+      "venueId": "josefina",
+      "geo": {
+        "latitude": 41.1487172,
+        "longitude": -8.596391,
+        "coordinateSourceUrl": "https://www.waze.com/live-map/directions/portugal/porto-district/porto/oficina-josefina?to=place.ChIJgVGHgD5lJA0ReDudBeOFbhU",
+        "originId": "ctt-4-caminhos",
+        "method": "straight-line"
+      },
+      "validationStatus": "verified",
+      "validationReasons": [],
+      "addedAt": "2026-12-24T16:25:58.570329+00:00"
     }
   ],
   "pendingEvents": [
@@ -2738,7 +2792,7 @@
   ],
   "excludedEvents": [],
   "eligibilitySummary": {
-    "published": 4,
+    "published": 5,
     "pending": 49,
     "outsideRadius": 0
   },
@@ -2752,8 +2806,8 @@
       "category": "Natureza",
       "description": "Aquário para todas as idades. Menores de 16 anos acompanhados por um adulto. Compra de bilhetes sujeita às condições do aquário.",
       "weekendHours": "Sábados e domingos: 10:00–19:00 · última entrada às 18:15.",
-      "validFrom": "2026-12-23",
-      "validUntil": "2027-02-06",
+      "validFrom": "2026-12-24",
+      "validUntil": "2027-02-07",
       "periodLabel": "Horário habitual de fim de semana",
       "price": "Bilhetes pagos · preço por confirmar",
       "bookingUrl": "https://www.visitsealife.com/porto/visitar/bilhetes-e-passes/bilhetes/",
@@ -2766,7 +2820,7 @@
         "https://www.visitsealife.com/porto/en/plan-your-visit/before-you-visit/opening-hours/",
         "https://www.visitsealife.com/porto/encontrar/informacoes/ajuda/"
       ],
-      "checkedAt": "2026-12-23T16:31:40.772223+00:00",
+      "checkedAt": "2026-12-24T16:25:58.570329+00:00",
       "sourceType": "official-outing",
       "sourceName": "SEA LIFE Porto",
       "distanceKm": 3.6866,
@@ -2800,7 +2854,7 @@
       "evidenceUrls": [
         "https://visitmaia.pt/public/eventos/mercadinho-de-natal-maia-natal-2026"
       ],
-      "checkedAt": "2026-12-23T16:31:40.772223+00:00",
+      "checkedAt": "2026-12-24T16:25:58.570329+00:00",
       "sourceType": "official-outing",
       "sourceName": "Maia · Mercadinho de Natal",
       "distanceKm": 5.5892,
