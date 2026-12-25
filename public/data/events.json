@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-25T16:33:51+00:00",
-  "lastSuccessfulScan": "2026-12-25T16:33:51+00:00",
+  "updatedAt": "2026-12-25T17:15:18+00:00",
+  "lastSuccessfulScan": "2026-12-25T17:15:18+00:00",
   "origin": "CTT Correios de 4 Caminhos, Senhora da Hora, Matosinhos",
   "windowDays": 42,
   "events": [
@@ -30,7 +30,7 @@
       "confidence": "structured-official",
       "evidence": "Dados estruturados do evento; vagas não confirmadas.",
       "evidenceDate": "2026-12-25",
-      "discoveredAt": "2026-12-25T16:31:46+00:00",
+      "discoveredAt": "2026-12-25T17:12:58+00:00",
       "sourceType": "auto-jsonld",
       "priority": 48,
       "sessionEvidence": {
@@ -41,7 +41,7 @@
         "maxMonths": 36,
         "venue": "Oficina Josefina",
         "sourceUrl": "https://www.oficinajosefina.com/beb%C3%A9s",
-        "checkedAt": "2026-12-25T16:31:07.498606+00:00",
+        "checkedAt": "2026-12-25T17:12:24.625415+00:00",
         "kind": "official-programme"
       },
       "validationStatus": "verified",
@@ -84,7 +84,7 @@
       "confidence": "structured-official",
       "evidence": "Dados estruturados do evento; vagas não confirmadas.",
       "evidenceDate": "2026-12-25",
-      "discoveredAt": "2026-12-25T16:31:46+00:00",
+      "discoveredAt": "2026-12-25T17:12:58+00:00",
       "sourceType": "auto-jsonld",
       "priority": 48,
       "sessionEvidence": {
@@ -95,7 +95,7 @@
         "maxMonths": 36,
         "venue": "Oficina Josefina",
         "sourceUrl": "https://www.oficinajosefina.com/beb%C3%A9s",
-        "checkedAt": "2026-12-25T16:31:07.498606+00:00",
+        "checkedAt": "2026-12-25T17:12:24.625415+00:00",
         "kind": "official-programme"
       },
       "validationStatus": "verified",
@@ -138,7 +138,7 @@
       "confidence": "structured-official",
       "evidence": "Dados estruturados do evento; vagas não confirmadas.",
       "evidenceDate": "2026-12-25",
-      "discoveredAt": "2026-12-25T16:31:46+00:00",
+      "discoveredAt": "2026-12-25T17:12:58+00:00",
       "sourceType": "auto-jsonld",
       "priority": 48,
       "sessionEvidence": {
@@ -149,7 +149,7 @@
         "maxMonths": 36,
         "venue": "Oficina Josefina",
         "sourceUrl": "https://www.oficinajosefina.com/beb%C3%A9s",
-        "checkedAt": "2026-12-25T16:31:07.498606+00:00",
+        "checkedAt": "2026-12-25T17:12:24.625415+00:00",
         "kind": "official-programme"
       },
       "validationStatus": "verified",
@@ -192,7 +192,7 @@
       "confidence": "structured-official",
       "evidence": "Dados estruturados do evento; vagas não confirmadas.",
       "evidenceDate": "2026-12-25",
-      "discoveredAt": "2026-12-25T16:31:46+00:00",
+      "discoveredAt": "2026-12-25T17:12:58+00:00",
       "sourceType": "auto-jsonld",
       "priority": 48,
       "sessionEvidence": {
@@ -203,7 +203,7 @@
         "maxMonths": 36,
         "venue": "Oficina Josefina",
         "sourceUrl": "https://www.oficinajosefina.com/beb%C3%A9s",
-        "checkedAt": "2026-12-25T16:31:07.498606+00:00",
+        "checkedAt": "2026-12-25T17:12:24.625415+00:00",
         "kind": "official-programme"
       },
       "validationStatus": "verified",
@@ -246,7 +246,7 @@
       "confidence": "structured-official",
       "evidence": "Dados estruturados do evento; vagas não confirmadas.",
       "evidenceDate": "2026-12-25",
-      "discoveredAt": "2026-12-25T16:31:46+00:00",
+      "discoveredAt": "2026-12-25T17:12:58+00:00",
       "sourceType": "auto-jsonld",
       "priority": 48,
       "sessionEvidence": {
@@ -257,7 +257,7 @@
         "maxMonths": 36,
         "venue": "Oficina Josefina",
         "sourceUrl": "https://www.oficinajosefina.com/beb%C3%A9s",
-        "checkedAt": "2026-12-25T16:31:07.498606+00:00",
+        "checkedAt": "2026-12-25T17:12:24.625415+00:00",
         "kind": "official-programme"
       },
       "validationStatus": "verified",
@@ -2820,7 +2820,7 @@
         "https://www.visitsealife.com/porto/en/plan-your-visit/before-you-visit/opening-hours/",
         "https://www.visitsealife.com/porto/encontrar/informacoes/ajuda/"
       ],
-      "checkedAt": "2026-12-25T16:31:07.498606+00:00",
+      "checkedAt": "2026-12-25T17:12:24.625415+00:00",
       "sourceType": "official-outing",
       "sourceName": "SEA LIFE Porto",
       "distanceKm": 3.6866,
