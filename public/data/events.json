@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-25T17:15:18+00:00",
-  "lastSuccessfulScan": "2026-12-25T17:15:18+00:00",
+  "updatedAt": "2026-12-25T17:25:14+00:00",
+  "lastSuccessfulScan": "2026-12-25T17:25:14+00:00",
   "origin": "CTT Correios de 4 Caminhos, Senhora da Hora, Matosinhos",
   "windowDays": 42,
   "events": [
@@ -30,7 +30,7 @@
       "confidence": "structured-official",
       "evidence": "Dados estruturados do evento; vagas não confirmadas.",
       "evidenceDate": "2026-12-25",
-      "discoveredAt": "2026-12-25T17:12:58+00:00",
+      "discoveredAt": "2026-12-25T17:23:06+00:00",
       "sourceType": "auto-jsonld",
       "priority": 48,
       "sessionEvidence": {
@@ -41,7 +41,7 @@
         "maxMonths": 36,
         "venue": "Oficina Josefina",
         "sourceUrl": "https://www.oficinajosefina.com/beb%C3%A9s",
-        "checkedAt": "2026-12-25T17:12:24.625415+00:00",
+        "checkedAt": "2026-12-25T17:22:20.994937+00:00",
         "kind": "official-programme"
       },
       "validationStatus": "verified",
@@ -84,7 +84,7 @@
       "confidence": "structured-official",
       "evidence": "Dados estruturados do evento; vagas não confirmadas.",
       "evidenceDate": "2026-12-25",
-      "discoveredAt": "2026-12-25T17:12:58+00:00",
+      "discoveredAt": "2026-12-25T17:23:06+00:00",
       "sourceType": "auto-jsonld",
       "priority": 48,
       "sessionEvidence": {
@@ -95,7 +95,7 @@
         "maxMonths": 36,
         "venue": "Oficina Josefina",
         "sourceUrl": "https://www.oficinajosefina.com/beb%C3%A9s",
-        "checkedAt": "2026-12-25T17:12:24.625415+00:00",
+        "checkedAt": "2026-12-25T17:22:20.994937+00:00",
         "kind": "official-programme"
       },
       "validationStatus": "verified",
@@ -138,7 +138,7 @@
       "confidence": "structured-official",
       "evidence": "Dados estruturados do evento; vagas não confirmadas.",
       "evidenceDate": "2026-12-25",
-      "discoveredAt": "2026-12-25T17:12:58+00:00",
+      "discoveredAt": "2026-12-25T17:23:06+00:00",
       "sourceType": "auto-jsonld",
       "priority": 48,
       "sessionEvidence": {
@@ -149,7 +149,7 @@
         "maxMonths": 36,
         "venue": "Oficina Josefina",
         "sourceUrl": "https://www.oficinajosefina.com/beb%C3%A9s",
-        "checkedAt": "2026-12-25T17:12:24.625415+00:00",
+        "checkedAt": "2026-12-25T17:22:20.994937+00:00",
         "kind": "official-programme"
       },
       "validationStatus": "verified",
@@ -192,7 +192,7 @@
       "confidence": "structured-official",
       "evidence": "Dados estruturados do evento; vagas não confirmadas.",
       "evidenceDate": "2026-12-25",
-      "discoveredAt": "2026-12-25T17:12:58+00:00",
+      "discoveredAt": "2026-12-25T17:23:06+00:00",
       "sourceType": "auto-jsonld",
       "priority": 48,
       "sessionEvidence": {
@@ -203,7 +203,7 @@
         "maxMonths": 36,
         "venue": "Oficina Josefina",
         "sourceUrl": "https://www.oficinajosefina.com/beb%C3%A9s",
-        "checkedAt": "2026-12-25T17:12:24.625415+00:00",
+        "checkedAt": "2026-12-25T17:22:20.994937+00:00",
         "kind": "official-programme"
       },
       "validationStatus": "verified",
@@ -246,7 +246,7 @@
       "confidence": "structured-official",
       "evidence": "Dados estruturados do evento; vagas não confirmadas.",
       "evidenceDate": "2026-12-25",
-      "discoveredAt": "2026-12-25T17:12:58+00:00",
+      "discoveredAt": "2026-12-25T17:23:06+00:00",
       "sourceType": "auto-jsonld",
       "priority": 48,
       "sessionEvidence": {
@@ -257,7 +257,7 @@
         "maxMonths": 36,
         "venue": "Oficina Josefina",
         "sourceUrl": "https://www.oficinajosefina.com/beb%C3%A9s",
-        "checkedAt": "2026-12-25T17:12:24.625415+00:00",
+        "checkedAt": "2026-12-25T17:22:20.994937+00:00",
         "kind": "official-programme"
       },
       "validationStatus": "verified",
@@ -2282,22 +2282,10 @@
       "discoveredAt": "2026-12-19T14:57:53+00:00",
       "sourceType": "auto-jsonld",
       "priority": 48,
-      "sessionEvidence": {
-        "date": "2026-12-19",
-        "start": "10:30",
-        "end": "11:15",
-        "minMonths": 18,
-        "maxMonths": 36,
-        "venue": "Biblioteca Municipal Almeida Garrett",
-        "sourceUrl": "https://www.bibliotecasdoporto.pt/evento/papi-opus-8-espetaculo/",
-        "checkedAt": "2026-12-19T14:57:33.708178+00:00",
-        "kind": "official-programme",
-        "contextSourceUrl": "https://www.bibliotecasdoporto.pt/evento/nano-mini-micro-festival-para-a-infancia-do-porto/"
-      },
       "validationStatus": "pending",
       "validationReasons": [
         "Fora dos próximos fins de semana",
-        "Evidência da sessão desatualizada"
+        "Sessão sem evidência específica"
       ],
       "addedAt": "2026-11-10T11:41:08+00:00",
       "settingEvidence": {
@@ -2347,22 +2335,10 @@
       "discoveredAt": "2026-12-19T14:57:53+00:00",
       "sourceType": "auto-jsonld",
       "priority": 48,
-      "sessionEvidence": {
-        "date": "2026-12-19",
-        "start": "11:30",
-        "end": "12:15",
-        "minMonths": 18,
-        "maxMonths": 36,
-        "venue": "Biblioteca Municipal Almeida Garrett",
-        "sourceUrl": "https://www.bibliotecasdoporto.pt/evento/papi-opus-8-espetaculo/",
-        "checkedAt": "2026-12-19T14:57:33.708178+00:00",
-        "kind": "official-programme",
-        "contextSourceUrl": "https://www.bibliotecasdoporto.pt/evento/nano-mini-micro-festival-para-a-infancia-do-porto/"
-      },
       "validationStatus": "pending",
       "validationReasons": [
         "Fora dos próximos fins de semana",
-        "Evidência da sessão desatualizada"
+        "Sessão sem evidência específica"
       ],
       "addedAt": "2026-11-10T11:41:08+00:00",
       "settingEvidence": {
@@ -2820,7 +2796,7 @@
         "https://www.visitsealife.com/porto/en/plan-your-visit/before-you-visit/opening-hours/",
         "https://www.visitsealife.com/porto/encontrar/informacoes/ajuda/"
       ],
-      "checkedAt": "2026-12-25T17:12:24.625415+00:00",
+      "checkedAt": "2026-12-25T17:22:20.994937+00:00",
       "sourceType": "official-outing",
       "sourceName": "SEA LIFE Porto",
       "distanceKm": 3.6866,
@@ -2830,6 +2806,40 @@
         "latitude": 41.168694,
         "longitude": -8.687501,
         "coordinateSourceUrl": "https://www.openstreetmap.org/way/110801272",
+        "originId": "ctt-4-caminhos",
+        "method": "straight-line"
+      }
+    },
+    {
+      "id": "outing-maia-natal-2026",
+      "title": "Mercadinho de Natal da Maia",
+      "venue": "Praça Dr. José Vieira de Carvalho",
+      "category": "Festival",
+      "description": "Mercado municipal para todas as idades, com artesanato e gastronomia. Acessível a carrinhos de bebé.",
+      "weekendHours": "Sábado: 10:00–24:00 · domingo: 10:00–22:00.",
+      "validFrom": "2026-11-27",
+      "validUntil": "2027-01-03",
+      "periodLabel": "27 nov 2026 – 3 jan 2027",
+      "price": "Entrada gratuita · compras à parte",
+      "bookingUrl": null,
+      "indoor": false,
+      "note": "Artesanato até 24 de dezembro; gastronomia até 3 de janeiro. Dias 25 de dezembro e 1 de janeiro: encerrado. Pista de gelo e carrossel têm regras próprias e não estão incluídos nesta recomendação.",
+      "validationStatus": "verified",
+      "admission": "all-ages",
+      "sourceUrl": "https://visitmaia.pt/public/eventos/mercadinho-de-natal-maia-natal-2026",
+      "evidenceUrls": [
+        "https://visitmaia.pt/public/eventos/mercadinho-de-natal-maia-natal-2026"
+      ],
+      "checkedAt": "2026-12-25T17:22:20.994937+00:00",
+      "sourceType": "official-outing",
+      "sourceName": "Maia · Mercadinho de Natal",
+      "distanceKm": 5.5892,
+      "distanceWithinRadius": true,
+      "venueId": "praca-maia",
+      "geo": {
+        "latitude": 41.233151,
+        "longitude": -8.622461,
+        "coordinateSourceUrl": "https://www.openstreetmap.org/way/401789441",
         "originId": "ctt-4-caminhos",
         "method": "straight-line"
       }
