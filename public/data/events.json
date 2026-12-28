@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-27T16:07:43+00:00",
-  "lastSuccessfulScan": "2026-12-27T16:07:43+00:00",
+  "updatedAt": "2026-12-28T20:01:37+00:00",
+  "lastSuccessfulScan": "2026-12-28T20:01:37+00:00",
   "origin": "CTT Correios de 4 Caminhos, Senhora da Hora, Matosinhos",
   "windowDays": 42,
   "events": [
@@ -29,8 +29,8 @@
       "indoor": null,
       "confidence": "structured-official",
       "evidence": "Dados estruturados do evento; vagas não confirmadas.",
-      "evidenceDate": "2026-12-27",
-      "discoveredAt": "2026-12-27T16:05:24+00:00",
+      "evidenceDate": "2026-12-28",
+      "discoveredAt": "2026-12-28T19:59:11+00:00",
       "sourceType": "auto-jsonld",
       "priority": 48,
       "sessionEvidence": {
@@ -41,7 +41,7 @@
         "maxMonths": 36,
         "venue": "Oficina Josefina",
         "sourceUrl": "https://www.oficinajosefina.com/beb%C3%A9s",
-        "checkedAt": "2026-12-27T16:04:39.968348+00:00",
+        "checkedAt": "2026-12-28T19:58:29.266878+00:00",
         "kind": "official-programme"
       },
       "validationStatus": "verified",
@@ -83,8 +83,8 @@
       "indoor": null,
       "confidence": "structured-official",
       "evidence": "Dados estruturados do evento; vagas não confirmadas.",
-      "evidenceDate": "2026-12-27",
-      "discoveredAt": "2026-12-27T16:05:24+00:00",
+      "evidenceDate": "2026-12-28",
+      "discoveredAt": "2026-12-28T19:59:11+00:00",
       "sourceType": "auto-jsonld",
       "priority": 48,
       "sessionEvidence": {
@@ -95,7 +95,7 @@
         "maxMonths": 36,
         "venue": "Oficina Josefina",
         "sourceUrl": "https://www.oficinajosefina.com/beb%C3%A9s",
-        "checkedAt": "2026-12-27T16:04:39.968348+00:00",
+        "checkedAt": "2026-12-28T19:58:29.266878+00:00",
         "kind": "official-programme"
       },
       "validationStatus": "verified",
@@ -137,8 +137,8 @@
       "indoor": null,
       "confidence": "structured-official",
       "evidence": "Dados estruturados do evento; vagas não confirmadas.",
-      "evidenceDate": "2026-12-27",
-      "discoveredAt": "2026-12-27T16:05:24+00:00",
+      "evidenceDate": "2026-12-28",
+      "discoveredAt": "2026-12-28T19:59:11+00:00",
       "sourceType": "auto-jsonld",
       "priority": 48,
       "sessionEvidence": {
@@ -149,7 +149,7 @@
         "maxMonths": 36,
         "venue": "Oficina Josefina",
         "sourceUrl": "https://www.oficinajosefina.com/beb%C3%A9s",
-        "checkedAt": "2026-12-27T16:04:39.968348+00:00",
+        "checkedAt": "2026-12-28T19:58:29.266878+00:00",
         "kind": "official-programme"
       },
       "validationStatus": "verified",
@@ -191,8 +191,8 @@
       "indoor": null,
       "confidence": "structured-official",
       "evidence": "Dados estruturados do evento; vagas não confirmadas.",
-      "evidenceDate": "2026-12-27",
-      "discoveredAt": "2026-12-27T16:05:24+00:00",
+      "evidenceDate": "2026-12-28",
+      "discoveredAt": "2026-12-28T19:59:11+00:00",
       "sourceType": "auto-jsonld",
       "priority": 48,
       "sessionEvidence": {
@@ -203,7 +203,7 @@
         "maxMonths": 36,
         "venue": "Oficina Josefina",
         "sourceUrl": "https://www.oficinajosefina.com/beb%C3%A9s",
-        "checkedAt": "2026-12-27T16:04:39.968348+00:00",
+        "checkedAt": "2026-12-28T19:58:29.266878+00:00",
         "kind": "official-programme"
       },
       "validationStatus": "verified",
@@ -245,8 +245,8 @@
       "indoor": null,
       "confidence": "structured-official",
       "evidence": "Dados estruturados do evento; vagas não confirmadas.",
-      "evidenceDate": "2026-12-27",
-      "discoveredAt": "2026-12-27T16:05:24+00:00",
+      "evidenceDate": "2026-12-28",
+      "discoveredAt": "2026-12-28T19:59:11+00:00",
       "sourceType": "auto-jsonld",
       "priority": 48,
       "sessionEvidence": {
@@ -257,7 +257,7 @@
         "maxMonths": 36,
         "venue": "Oficina Josefina",
         "sourceUrl": "https://www.oficinajosefina.com/beb%C3%A9s",
-        "checkedAt": "2026-12-27T16:04:39.968348+00:00",
+        "checkedAt": "2026-12-28T19:58:29.266878+00:00",
         "kind": "official-programme"
       },
       "validationStatus": "verified",
@@ -2751,6 +2751,7 @@
       "priority": 48,
       "validationStatus": "pending",
       "validationReasons": [
+        "Fora dos próximos fins de semana",
         "Sessão sem evidência específica"
       ],
       "addedAt": "2026-11-13T16:58:00+00:00",
@@ -2782,8 +2783,8 @@
       "category": "Natureza",
       "description": "Aquário para todas as idades. Menores de 16 anos acompanhados por um adulto. Compra de bilhetes sujeita às condições do aquário.",
       "weekendHours": "Sábados e domingos: 10:00–19:00 · última entrada às 18:15.",
-      "validFrom": "2026-12-27",
-      "validUntil": "2027-02-10",
+      "validFrom": "2026-12-28",
+      "validUntil": "2027-02-11",
       "periodLabel": "Horário habitual de fim de semana",
       "price": "Bilhetes pagos · preço por confirmar",
       "bookingUrl": "https://www.visitsealife.com/porto/visitar/bilhetes-e-passes/bilhetes/",
@@ -2796,7 +2797,7 @@
         "https://www.visitsealife.com/porto/en/plan-your-visit/before-you-visit/opening-hours/",
         "https://www.visitsealife.com/porto/encontrar/informacoes/ajuda/"
       ],
-      "checkedAt": "2026-12-27T16:04:39.968348+00:00",
+      "checkedAt": "2026-12-28T19:58:29.266878+00:00",
       "sourceType": "official-outing",
       "sourceName": "SEA LIFE Porto",
       "distanceKm": 3.6866,
@@ -2830,7 +2831,7 @@
       "evidenceUrls": [
         "https://visitmaia.pt/public/eventos/mercadinho-de-natal-maia-natal-2026"
       ],
-      "checkedAt": "2026-12-27T16:04:39.968348+00:00",
+      "checkedAt": "2026-12-28T19:58:29.266878+00:00",
       "sourceType": "official-outing",
       "sourceName": "Maia · Mercadinho de Natal",
       "distanceKm": 5.5892,
