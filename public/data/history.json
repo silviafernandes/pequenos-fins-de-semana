@@ -167,16 +167,16 @@
       "lastChecked": "2026-11-09T22:59:16+00:00"
     }
   },
-  "lastRun": "2026-12-31T17:10:46+00:00",
+  "lastRun": "2027-01-01T17:21:48+00:00",
   "scanStats": {
     "sourcesOk": 29,
     "sourcesFailed": 0,
-    "autoEvents": 8,
+    "autoEvents": 0,
     "collectionHealth": {
       "review-needed": 8,
       "partial": 7,
-      "discovery-only": 10,
-      "collected": 3,
+      "discovery-only": 9,
+      "collected": 4,
       "no-sessions": 1
     }
   },
@@ -189,18 +189,18 @@
         "weekendForm": "https://docs.google.com/forms/d/e/1FAIpQLScd4N4mxUFYqP6l6kMYB6LvdyTCm4_Q5LGWyfWp5ekNYFtKSw/viewform",
         "newsletterIssues": [
           "https://playlabporto.beehiiv.com/p/em-agosto-no-playlab",
-          "https://playlabporto.beehiiv.com/p/no-proximo-sabado-no-playlab",
           "https://playlabporto.beehiiv.com/p/novembro-no-playlab",
+          "https://playlabporto.beehiiv.com/p/playlabjan27",
           "https://playlabporto.beehiiv.com/p/segundaquinzenadeagosto",
           "https://playlabporto.beehiiv.com/p/setembro-no-playlab-e-o-nosso-segundo-aniversario",
           "https://playlabporto.beehiiv.com/p/setembro-no-playlab-novas-experiencias-e-uma-celebracao-muito-especial-1"
         ],
         "agendaRevision": "1798735388636"
       },
-      "checkedAt": "2026-12-31T17:07:52.840114+00:00",
-      "changedAt": "2026-12-31T17:07:52.840114+00:00",
+      "checkedAt": "2027-01-01T17:18:52.056718+00:00",
+      "changedAt": "2027-01-01T17:18:52.056718+00:00",
       "changeReasons": [
-        "Agenda oficial atualizada"
+        "Nova newsletter publicada"
       ],
       "pendingReview": true
     }
@@ -229,8 +229,8 @@
     "scripts/telegram_alerts.py": "ab22e638b6edf8e8854271a351df9294a6bccfcc7d2b0b5f05816f4214d0cbda",
     "scripts/update.py": "7ab45076ca8f59553556f4727fbc0e0317fc55838343a500950008041b88f4a2"
   },
-  "collectionEventsDigest": "ef52710cf27e2a7920adf9b8f4bfc7db786b575a19ea161c989d86681d07efff",
-  "collectionDiscoveriesDigest": "fc34820d1c1118508de426453eccd36cf9568318a85728381d0a4a67b0405273",
+  "collectionEventsDigest": "c16f419e4931cb041b4f08fecfad5923fcc8f09d87ac67918137dc65c323d488",
+  "collectionDiscoveriesDigest": "065b05c4033477427777ee338d64abb0da4f15604ad01a37dc8f4bf40c356e72",
   "programmeChanges": [
     {
       "source": "PlayLab Porto",
@@ -247,7 +247,15 @@
         "Agenda oficial atualizada"
       ],
       "url": "https://sites.google.com/view/playlabporto/agenda"
+    },
+    {
+      "source": "PlayLab Porto",
+      "at": "2027-01-01T17:18:52.056718+00:00",
+      "reasons": [
+        "Nova newsletter publicada"
+      ],
+      "url": "https://sites.google.com/view/playlabporto/agenda"
     }
   ],
-  "collectionHistoryDigest": "8759d9a161d83c3ef0576b8659b590b0c8c900903327052c7a022f012b6f11d1"
+  "collectionHistoryDigest": "8fb8f82a8c33e126a1efa5ed44b10e09511a33d1a7f414ab5bec567fa2ce6ef5"
 }

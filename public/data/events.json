@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-31T17:10:46+00:00",
-  "lastSuccessfulScan": "2026-12-31T17:10:46+00:00",
+  "updatedAt": "2027-01-01T17:21:48+00:00",
+  "lastSuccessfulScan": "2027-01-01T17:21:48+00:00",
   "origin": "CTT Correios de 4 Caminhos, Senhora da Hora, Matosinhos",
   "windowDays": 42,
   "events": [
@@ -29,8 +29,8 @@
       "indoor": null,
       "confidence": "structured-official",
       "evidence": "Dados estruturados do evento; vagas não confirmadas.",
-      "evidenceDate": "2026-12-31",
-      "discoveredAt": "2026-12-31T17:08:40+00:00",
+      "evidenceDate": "2027-01-01",
+      "discoveredAt": "2027-01-01T17:19:32+00:00",
       "sourceType": "auto-jsonld",
       "priority": 48,
       "sessionEvidence": {
@@ -41,7 +41,7 @@
         "maxMonths": 36,
         "venue": "Oficina Josefina",
         "sourceUrl": "https://www.oficinajosefina.com/beb%C3%A9s",
-        "checkedAt": "2026-12-31T17:07:52.840114+00:00",
+        "checkedAt": "2027-01-01T17:18:52.056718+00:00",
         "kind": "official-programme"
       },
       "validationStatus": "verified",
@@ -83,8 +83,8 @@
       "indoor": null,
       "confidence": "structured-official",
       "evidence": "Dados estruturados do evento; vagas não confirmadas.",
-      "evidenceDate": "2026-12-31",
-      "discoveredAt": "2026-12-31T17:08:40+00:00",
+      "evidenceDate": "2027-01-01",
+      "discoveredAt": "2027-01-01T17:19:32+00:00",
       "sourceType": "auto-jsonld",
       "priority": 48,
       "sessionEvidence": {
@@ -95,7 +95,7 @@
         "maxMonths": 36,
         "venue": "Oficina Josefina",
         "sourceUrl": "https://www.oficinajosefina.com/beb%C3%A9s",
-        "checkedAt": "2026-12-31T17:07:52.840114+00:00",
+        "checkedAt": "2027-01-01T17:18:52.056718+00:00",
         "kind": "official-programme"
       },
       "validationStatus": "verified",
@@ -137,8 +137,8 @@
       "indoor": true,
       "confidence": "structured-listing",
       "evidence": "Dados estruturados do evento; vagas não confirmadas.",
-      "evidenceDate": "2026-12-31",
-      "discoveredAt": "2026-12-31T17:10:19+00:00",
+      "evidenceDate": "2027-01-01",
+      "discoveredAt": "2027-01-01T17:19:50+00:00",
       "sourceType": "auto-jsonld",
       "priority": 48,
       "sessionEvidence": {
@@ -149,19 +149,22 @@
         "maxMonths": 72,
         "venue": "Casa da Música · Sala Ensaio 2",
         "sourceUrl": "https://casadamusica.com/event/som-de-la-e-de-ca-2/?selected_session=57394",
-        "checkedAt": "2026-12-31T17:07:52.840114+00:00",
+        "checkedAt": "2027-01-01T17:18:52.056718+00:00",
         "kind": "official-programme"
       },
       "settingEvidence": {
         "sourceUrl": "https://casadamusica.com/event/som-de-la-e-de-ca-2/?selected_session=57394",
-        "checkedAt": "2026-12-31T17:07:52.840114+00:00",
+        "checkedAt": "2027-01-01T17:18:52.056718+00:00",
         "text": "Sala Ensaio 2"
       },
       "bookingEvidence": {
         "sourceUrl": "https://casadamusica.com/event/som-de-la-e-de-ca-2/?selected_session=57394",
-        "checkedAt": "2026-12-31T17:07:52.840114+00:00",
+        "checkedAt": "2027-01-01T17:18:52.056718+00:00",
         "kind": "official-purchase-interface"
       },
+      "validationStatus": "verified",
+      "validationReasons": [],
+      "addedAt": "2026-12-31T17:07:52.840114+00:00",
       "distanceKm": 3.6685,
       "distanceWithinRadius": true,
       "venueId": "casa-musica",
@@ -171,10 +174,7 @@
         "coordinateSourceUrl": "https://www.openstreetmap.org/way/603359226",
         "originId": "ctt-4-caminhos",
         "method": "straight-line"
-      },
-      "validationStatus": "verified",
-      "validationReasons": [],
-      "addedAt": "2026-12-31T17:07:52.840114+00:00"
+      }
     },
     {
       "id": "auto-6cf2955be0d10",
@@ -201,8 +201,8 @@
       "indoor": true,
       "confidence": "structured-listing",
       "evidence": "Dados estruturados do evento; vagas não confirmadas.",
-      "evidenceDate": "2026-12-31",
-      "discoveredAt": "2026-12-31T17:10:19+00:00",
+      "evidenceDate": "2027-01-01",
+      "discoveredAt": "2027-01-01T17:19:50+00:00",
       "sourceType": "auto-jsonld",
       "priority": 48,
       "sessionEvidence": {
@@ -213,19 +213,22 @@
         "maxMonths": 72,
         "venue": "Casa da Música · Sala Ensaio 2",
         "sourceUrl": "https://casadamusica.com/event/som-de-la-e-de-ca-2/?selected_session=57394",
-        "checkedAt": "2026-12-31T17:07:52.840114+00:00",
+        "checkedAt": "2027-01-01T17:18:52.056718+00:00",
         "kind": "official-programme"
       },
       "settingEvidence": {
         "sourceUrl": "https://casadamusica.com/event/som-de-la-e-de-ca-2/?selected_session=57394",
-        "checkedAt": "2026-12-31T17:07:52.840114+00:00",
+        "checkedAt": "2027-01-01T17:18:52.056718+00:00",
         "text": "Sala Ensaio 2"
       },
       "bookingEvidence": {
         "sourceUrl": "https://casadamusica.com/event/som-de-la-e-de-ca-2/?selected_session=57394",
-        "checkedAt": "2026-12-31T17:07:52.840114+00:00",
+        "checkedAt": "2027-01-01T17:18:52.056718+00:00",
         "kind": "official-purchase-interface"
       },
+      "validationStatus": "verified",
+      "validationReasons": [],
+      "addedAt": "2026-12-31T17:07:52.840114+00:00",
       "distanceKm": 3.6685,
       "distanceWithinRadius": true,
       "venueId": "casa-musica",
@@ -235,10 +238,7 @@
         "coordinateSourceUrl": "https://www.openstreetmap.org/way/603359226",
         "originId": "ctt-4-caminhos",
         "method": "straight-line"
-      },
-      "validationStatus": "verified",
-      "validationReasons": [],
-      "addedAt": "2026-12-31T17:07:52.840114+00:00"
+      }
     },
     {
       "id": "auto-a808d48d7a47d",
@@ -265,8 +265,8 @@
       "indoor": null,
       "confidence": "structured-official",
       "evidence": "Dados estruturados do evento; vagas não confirmadas.",
-      "evidenceDate": "2026-12-31",
-      "discoveredAt": "2026-12-31T17:08:40+00:00",
+      "evidenceDate": "2027-01-01",
+      "discoveredAt": "2027-01-01T17:19:32+00:00",
       "sourceType": "auto-jsonld",
       "priority": 48,
       "sessionEvidence": {
@@ -277,7 +277,7 @@
         "maxMonths": 36,
         "venue": "Oficina Josefina",
         "sourceUrl": "https://www.oficinajosefina.com/beb%C3%A9s",
-        "checkedAt": "2026-12-31T17:07:52.840114+00:00",
+        "checkedAt": "2027-01-01T17:18:52.056718+00:00",
         "kind": "official-programme"
       },
       "validationStatus": "verified",
@@ -319,8 +319,8 @@
       "indoor": true,
       "confidence": "structured-listing",
       "evidence": "Dados estruturados do evento; vagas não confirmadas.",
-      "evidenceDate": "2026-12-31",
-      "discoveredAt": "2026-12-31T17:10:18+00:00",
+      "evidenceDate": "2027-01-01",
+      "discoveredAt": "2027-01-01T17:21:26+00:00",
       "sourceType": "auto-jsonld",
       "priority": 48,
       "sessionEvidence": {
@@ -331,19 +331,22 @@
         "maxMonths": 72,
         "venue": "Casa da Música · Sala 2",
         "sourceUrl": "https://casadamusica.com/event/a-flauta-magica-do-mozart-5/?selected_session=57119",
-        "checkedAt": "2026-12-31T17:07:52.840114+00:00",
+        "checkedAt": "2027-01-01T17:18:52.056718+00:00",
         "kind": "official-programme"
       },
       "settingEvidence": {
         "sourceUrl": "https://casadamusica.com/event/a-flauta-magica-do-mozart-5/?selected_session=57119",
-        "checkedAt": "2026-12-31T17:07:52.840114+00:00",
+        "checkedAt": "2027-01-01T17:18:52.056718+00:00",
         "text": "Sala 2"
       },
       "bookingEvidence": {
         "sourceUrl": "https://casadamusica.com/event/a-flauta-magica-do-mozart-5/?selected_session=57119",
-        "checkedAt": "2026-12-31T17:07:52.840114+00:00",
+        "checkedAt": "2027-01-01T17:18:52.056718+00:00",
         "kind": "official-purchase-interface"
       },
+      "validationStatus": "verified",
+      "validationReasons": [],
+      "addedAt": "2026-12-31T17:07:52.840114+00:00",
       "distanceKm": 3.6685,
       "distanceWithinRadius": true,
       "venueId": "casa-musica",
@@ -353,10 +356,7 @@
         "coordinateSourceUrl": "https://www.openstreetmap.org/way/603359226",
         "originId": "ctt-4-caminhos",
         "method": "straight-line"
-      },
-      "validationStatus": "verified",
-      "validationReasons": [],
-      "addedAt": "2026-12-31T17:07:52.840114+00:00"
+      }
     },
     {
       "id": "auto-2bb17d2e0563b",
@@ -383,8 +383,8 @@
       "indoor": true,
       "confidence": "structured-listing",
       "evidence": "Dados estruturados do evento; vagas não confirmadas.",
-      "evidenceDate": "2026-12-31",
-      "discoveredAt": "2026-12-31T17:10:18+00:00",
+      "evidenceDate": "2027-01-01",
+      "discoveredAt": "2027-01-01T17:21:26+00:00",
       "sourceType": "auto-jsonld",
       "priority": 48,
       "sessionEvidence": {
@@ -395,19 +395,22 @@
         "maxMonths": 72,
         "venue": "Casa da Música · Sala 2",
         "sourceUrl": "https://casadamusica.com/event/a-flauta-magica-do-mozart-5/?selected_session=57119",
-        "checkedAt": "2026-12-31T17:07:52.840114+00:00",
+        "checkedAt": "2027-01-01T17:18:52.056718+00:00",
         "kind": "official-programme"
       },
       "settingEvidence": {
         "sourceUrl": "https://casadamusica.com/event/a-flauta-magica-do-mozart-5/?selected_session=57119",
-        "checkedAt": "2026-12-31T17:07:52.840114+00:00",
+        "checkedAt": "2027-01-01T17:18:52.056718+00:00",
         "text": "Sala 2"
       },
       "bookingEvidence": {
         "sourceUrl": "https://casadamusica.com/event/a-flauta-magica-do-mozart-5/?selected_session=57119",
-        "checkedAt": "2026-12-31T17:07:52.840114+00:00",
+        "checkedAt": "2027-01-01T17:18:52.056718+00:00",
         "kind": "official-purchase-interface"
       },
+      "validationStatus": "verified",
+      "validationReasons": [],
+      "addedAt": "2026-12-31T17:07:52.840114+00:00",
       "distanceKm": 3.6685,
       "distanceWithinRadius": true,
       "venueId": "casa-musica",
@@ -417,10 +420,7 @@
         "coordinateSourceUrl": "https://www.openstreetmap.org/way/603359226",
         "originId": "ctt-4-caminhos",
         "method": "straight-line"
-      },
-      "validationStatus": "verified",
-      "validationReasons": [],
-      "addedAt": "2026-12-31T17:07:52.840114+00:00"
+      }
     },
     {
       "id": "auto-a68fed805c806",
@@ -447,8 +447,8 @@
       "indoor": true,
       "confidence": "structured-listing",
       "evidence": "Dados estruturados do evento; vagas não confirmadas.",
-      "evidenceDate": "2026-12-31",
-      "discoveredAt": "2026-12-31T17:10:18+00:00",
+      "evidenceDate": "2027-01-01",
+      "discoveredAt": "2027-01-01T17:21:26+00:00",
       "sourceType": "auto-jsonld",
       "priority": 48,
       "sessionEvidence": {
@@ -459,19 +459,22 @@
         "maxMonths": 72,
         "venue": "Casa da Música · Sala 2",
         "sourceUrl": "https://casadamusica.com/event/a-flauta-magica-do-mozart-5/?selected_session=57119",
-        "checkedAt": "2026-12-31T17:07:52.840114+00:00",
+        "checkedAt": "2027-01-01T17:18:52.056718+00:00",
         "kind": "official-programme"
       },
       "settingEvidence": {
         "sourceUrl": "https://casadamusica.com/event/a-flauta-magica-do-mozart-5/?selected_session=57119",
-        "checkedAt": "2026-12-31T17:07:52.840114+00:00",
+        "checkedAt": "2027-01-01T17:18:52.056718+00:00",
         "text": "Sala 2"
       },
       "bookingEvidence": {
         "sourceUrl": "https://casadamusica.com/event/a-flauta-magica-do-mozart-5/?selected_session=57119",
-        "checkedAt": "2026-12-31T17:07:52.840114+00:00",
+        "checkedAt": "2027-01-01T17:18:52.056718+00:00",
         "kind": "official-purchase-interface"
       },
+      "validationStatus": "verified",
+      "validationReasons": [],
+      "addedAt": "2026-12-31T17:07:52.840114+00:00",
       "distanceKm": 3.6685,
       "distanceWithinRadius": true,
       "venueId": "casa-musica",
@@ -481,10 +484,7 @@
         "coordinateSourceUrl": "https://www.openstreetmap.org/way/603359226",
         "originId": "ctt-4-caminhos",
         "method": "straight-line"
-      },
-      "validationStatus": "verified",
-      "validationReasons": [],
-      "addedAt": "2026-12-31T17:07:52.840114+00:00"
+      }
     },
     {
       "id": "auto-4f67449496743",
@@ -511,8 +511,8 @@
       "indoor": null,
       "confidence": "structured-official",
       "evidence": "Dados estruturados do evento; vagas não confirmadas.",
-      "evidenceDate": "2026-12-31",
-      "discoveredAt": "2026-12-31T17:08:40+00:00",
+      "evidenceDate": "2027-01-01",
+      "discoveredAt": "2027-01-01T17:19:32+00:00",
       "sourceType": "auto-jsonld",
       "priority": 48,
       "sessionEvidence": {
@@ -523,7 +523,7 @@
         "maxMonths": 36,
         "venue": "Oficina Josefina",
         "sourceUrl": "https://www.oficinajosefina.com/beb%C3%A9s",
-        "checkedAt": "2026-12-31T17:07:52.840114+00:00",
+        "checkedAt": "2027-01-01T17:18:52.056718+00:00",
         "kind": "official-programme"
       },
       "validationStatus": "verified",
@@ -565,8 +565,8 @@
       "indoor": true,
       "confidence": "structured-listing",
       "evidence": "Dados estruturados do evento; vagas não confirmadas.",
-      "evidenceDate": "2026-12-31",
-      "discoveredAt": "2026-12-31T17:10:19+00:00",
+      "evidenceDate": "2027-01-01",
+      "discoveredAt": "2027-01-01T17:19:50+00:00",
       "sourceType": "auto-jsonld",
       "priority": 48,
       "sessionEvidence": {
@@ -577,19 +577,22 @@
         "maxMonths": 72,
         "venue": "Casa da Música · Sala Ensaio 2",
         "sourceUrl": "https://casadamusica.com/event/som-de-la-e-de-ca-2/?selected_session=57394",
-        "checkedAt": "2026-12-31T17:07:52.840114+00:00",
+        "checkedAt": "2027-01-01T17:18:52.056718+00:00",
         "kind": "official-programme"
       },
       "settingEvidence": {
         "sourceUrl": "https://casadamusica.com/event/som-de-la-e-de-ca-2/?selected_session=57394",
-        "checkedAt": "2026-12-31T17:07:52.840114+00:00",
+        "checkedAt": "2027-01-01T17:18:52.056718+00:00",
         "text": "Sala Ensaio 2"
       },
       "bookingEvidence": {
         "sourceUrl": "https://casadamusica.com/event/som-de-la-e-de-ca-2/?selected_session=57394",
-        "checkedAt": "2026-12-31T17:07:52.840114+00:00",
+        "checkedAt": "2027-01-01T17:18:52.056718+00:00",
         "kind": "official-purchase-interface"
       },
+      "validationStatus": "verified",
+      "validationReasons": [],
+      "addedAt": "2026-12-31T17:07:52.840114+00:00",
       "distanceKm": 3.6685,
       "distanceWithinRadius": true,
       "venueId": "casa-musica",
@@ -599,10 +602,7 @@
         "coordinateSourceUrl": "https://www.openstreetmap.org/way/603359226",
         "originId": "ctt-4-caminhos",
         "method": "straight-line"
-      },
-      "validationStatus": "verified",
-      "validationReasons": [],
-      "addedAt": "2026-12-31T17:07:52.840114+00:00"
+      }
     },
     {
       "id": "auto-981f6c258a744",
@@ -629,8 +629,8 @@
       "indoor": true,
       "confidence": "structured-listing",
       "evidence": "Dados estruturados do evento; vagas não confirmadas.",
-      "evidenceDate": "2026-12-31",
-      "discoveredAt": "2026-12-31T17:10:19+00:00",
+      "evidenceDate": "2027-01-01",
+      "discoveredAt": "2027-01-01T17:19:50+00:00",
       "sourceType": "auto-jsonld",
       "priority": 48,
       "sessionEvidence": {
@@ -641,19 +641,22 @@
         "maxMonths": 72,
         "venue": "Casa da Música · Sala Ensaio 2",
         "sourceUrl": "https://casadamusica.com/event/som-de-la-e-de-ca-2/?selected_session=57394",
-        "checkedAt": "2026-12-31T17:07:52.840114+00:00",
+        "checkedAt": "2027-01-01T17:18:52.056718+00:00",
         "kind": "official-programme"
       },
       "settingEvidence": {
         "sourceUrl": "https://casadamusica.com/event/som-de-la-e-de-ca-2/?selected_session=57394",
-        "checkedAt": "2026-12-31T17:07:52.840114+00:00",
+        "checkedAt": "2027-01-01T17:18:52.056718+00:00",
         "text": "Sala Ensaio 2"
       },
       "bookingEvidence": {
         "sourceUrl": "https://casadamusica.com/event/som-de-la-e-de-ca-2/?selected_session=57394",
-        "checkedAt": "2026-12-31T17:07:52.840114+00:00",
+        "checkedAt": "2027-01-01T17:18:52.056718+00:00",
         "kind": "official-purchase-interface"
       },
+      "validationStatus": "verified",
+      "validationReasons": [],
+      "addedAt": "2026-12-31T17:07:52.840114+00:00",
       "distanceKm": 3.6685,
       "distanceWithinRadius": true,
       "venueId": "casa-musica",
@@ -663,10 +666,7 @@
         "coordinateSourceUrl": "https://www.openstreetmap.org/way/603359226",
         "originId": "ctt-4-caminhos",
         "method": "straight-line"
-      },
-      "validationStatus": "verified",
-      "validationReasons": [],
-      "addedAt": "2026-12-31T17:07:52.840114+00:00"
+      }
     },
     {
       "id": "auto-2a36f0ba9ed1a",
@@ -693,8 +693,8 @@
       "indoor": null,
       "confidence": "structured-official",
       "evidence": "Dados estruturados do evento; vagas não confirmadas.",
-      "evidenceDate": "2026-12-31",
-      "discoveredAt": "2026-12-31T17:08:40+00:00",
+      "evidenceDate": "2027-01-01",
+      "discoveredAt": "2027-01-01T17:19:32+00:00",
       "sourceType": "auto-jsonld",
       "priority": 48,
       "sessionEvidence": {
@@ -705,7 +705,7 @@
         "maxMonths": 36,
         "venue": "Oficina Josefina",
         "sourceUrl": "https://www.oficinajosefina.com/beb%C3%A9s",
-        "checkedAt": "2026-12-31T17:07:52.840114+00:00",
+        "checkedAt": "2027-01-01T17:18:52.056718+00:00",
         "kind": "official-programme"
       },
       "validationStatus": "verified",
@@ -747,8 +747,8 @@
       "indoor": null,
       "confidence": "structured-official",
       "evidence": "Dados estruturados do evento; vagas não confirmadas.",
-      "evidenceDate": "2026-12-31",
-      "discoveredAt": "2026-12-31T17:08:40+00:00",
+      "evidenceDate": "2027-01-01",
+      "discoveredAt": "2027-01-01T17:19:32+00:00",
       "sourceType": "auto-jsonld",
       "priority": 48,
       "sessionEvidence": {
@@ -759,9 +759,12 @@
         "maxMonths": 36,
         "venue": "Oficina Josefina",
         "sourceUrl": "https://www.oficinajosefina.com/beb%C3%A9s",
-        "checkedAt": "2026-12-31T17:07:52.840114+00:00",
+        "checkedAt": "2027-01-01T17:18:52.056718+00:00",
         "kind": "official-programme"
       },
+      "validationStatus": "verified",
+      "validationReasons": [],
+      "addedAt": "2026-12-31T17:07:52.840114+00:00",
       "distanceKm": 6.3544,
       "distanceWithinRadius": true,
       "venueId": "josefina",
@@ -771,10 +774,7 @@
         "coordinateSourceUrl": "https://www.waze.com/live-map/directions/portugal/porto-district/porto/oficina-josefina?to=place.ChIJgVGHgD5lJA0ReDudBeOFbhU",
         "originId": "ctt-4-caminhos",
         "method": "straight-line"
-      },
-      "validationStatus": "verified",
-      "validationReasons": [],
-      "addedAt": "2026-12-31T17:07:52.840114+00:00"
+      }
     }
   ],
   "pendingEvents": [
@@ -3285,8 +3285,8 @@
       "category": "Natureza",
       "description": "Aquário para todas as idades. Menores de 16 anos acompanhados por um adulto. Compra de bilhetes sujeita às condições do aquário.",
       "weekendHours": "Sábados e domingos: 10:00–19:00 · última entrada às 18:15.",
-      "validFrom": "2026-12-31",
-      "validUntil": "2027-02-14",
+      "validFrom": "2027-01-01",
+      "validUntil": "2027-02-15",
       "periodLabel": "Horário habitual de fim de semana",
       "price": "Bilhetes pagos · preço por confirmar",
       "bookingUrl": "https://www.visitsealife.com/porto/visitar/bilhetes-e-passes/bilhetes/",
@@ -3299,7 +3299,7 @@
         "https://www.visitsealife.com/porto/en/plan-your-visit/before-you-visit/opening-hours/",
         "https://www.visitsealife.com/porto/encontrar/informacoes/ajuda/"
       ],
-      "checkedAt": "2026-12-31T17:07:52.840114+00:00",
+      "checkedAt": "2027-01-01T17:18:52.056718+00:00",
       "sourceType": "official-outing",
       "sourceName": "SEA LIFE Porto",
       "distanceKm": 3.6866,
@@ -3333,7 +3333,7 @@
       "evidenceUrls": [
         "https://visitmaia.pt/public/eventos/mercadinho-de-natal-maia-natal-2026"
       ],
-      "checkedAt": "2026-12-31T17:07:52.840114+00:00",
+      "checkedAt": "2027-01-01T17:18:52.056718+00:00",
       "sourceType": "official-outing",
       "sourceName": "Maia · Mercadinho de Natal",
       "distanceKm": 5.5892,
