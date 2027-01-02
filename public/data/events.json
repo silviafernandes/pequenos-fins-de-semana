@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2027-01-01T18:31:28+00:00",
-  "lastSuccessfulScan": "2027-01-01T18:31:28+00:00",
+  "updatedAt": "2027-01-02T16:15:34+00:00",
+  "lastSuccessfulScan": "2027-01-02T16:15:34+00:00",
   "origin": "CTT Correios de 4 Caminhos, Senhora da Hora, Matosinhos",
   "windowDays": 42,
   "events": [
@@ -29,8 +29,8 @@
       "indoor": null,
       "confidence": "structured-official",
       "evidence": "Dados estruturados do evento; vagas não confirmadas.",
-      "evidenceDate": "2027-01-01",
-      "discoveredAt": "2027-01-01T18:28:49+00:00",
+      "evidenceDate": "2027-01-02",
+      "discoveredAt": "2027-01-02T16:12:57+00:00",
       "sourceType": "auto-jsonld",
       "priority": 48,
       "sessionEvidence": {
@@ -41,7 +41,7 @@
         "maxMonths": 36,
         "venue": "Oficina Josefina",
         "sourceUrl": "https://www.oficinajosefina.com/beb%C3%A9s",
-        "checkedAt": "2027-01-01T18:28:08.381100+00:00",
+        "checkedAt": "2027-01-02T16:12:11.689277+00:00",
         "kind": "official-programme"
       },
       "validationStatus": "verified",
@@ -83,8 +83,8 @@
       "indoor": null,
       "confidence": "structured-official",
       "evidence": "Dados estruturados do evento; vagas não confirmadas.",
-      "evidenceDate": "2027-01-01",
-      "discoveredAt": "2027-01-01T18:28:49+00:00",
+      "evidenceDate": "2027-01-02",
+      "discoveredAt": "2027-01-02T16:12:57+00:00",
       "sourceType": "auto-jsonld",
       "priority": 48,
       "sessionEvidence": {
@@ -95,7 +95,7 @@
         "maxMonths": 36,
         "venue": "Oficina Josefina",
         "sourceUrl": "https://www.oficinajosefina.com/beb%C3%A9s",
-        "checkedAt": "2027-01-01T18:28:08.381100+00:00",
+        "checkedAt": "2027-01-02T16:12:11.689277+00:00",
         "kind": "official-programme"
       },
       "validationStatus": "verified",
@@ -137,8 +137,8 @@
       "indoor": true,
       "confidence": "structured-listing",
       "evidence": "Dados estruturados do evento; vagas não confirmadas.",
-      "evidenceDate": "2027-01-01",
-      "discoveredAt": "2027-01-01T18:31:04+00:00",
+      "evidenceDate": "2027-01-02",
+      "discoveredAt": "2027-01-02T16:13:15+00:00",
       "sourceType": "auto-jsonld",
       "priority": 48,
       "sessionEvidence": {
@@ -149,17 +149,17 @@
         "maxMonths": 72,
         "venue": "Casa da Música · Sala Ensaio 2",
         "sourceUrl": "https://casadamusica.com/event/som-de-la-e-de-ca-2/?selected_session=57394",
-        "checkedAt": "2027-01-01T18:28:08.381100+00:00",
+        "checkedAt": "2027-01-02T16:12:11.689277+00:00",
         "kind": "official-programme"
       },
       "settingEvidence": {
         "sourceUrl": "https://casadamusica.com/event/som-de-la-e-de-ca-2/?selected_session=57394",
-        "checkedAt": "2027-01-01T18:28:08.381100+00:00",
+        "checkedAt": "2027-01-02T16:12:11.689277+00:00",
         "text": "Sala Ensaio 2"
       },
       "bookingEvidence": {
         "sourceUrl": "https://casadamusica.com/event/som-de-la-e-de-ca-2/?selected_session=57394",
-        "checkedAt": "2027-01-01T18:28:08.381100+00:00",
+        "checkedAt": "2027-01-02T16:12:11.689277+00:00",
         "kind": "official-purchase-interface"
       },
       "validationStatus": "verified",
@@ -201,8 +201,8 @@
       "indoor": true,
       "confidence": "structured-listing",
       "evidence": "Dados estruturados do evento; vagas não confirmadas.",
-      "evidenceDate": "2027-01-01",
-      "discoveredAt": "2027-01-01T18:31:04+00:00",
+      "evidenceDate": "2027-01-02",
+      "discoveredAt": "2027-01-02T16:13:15+00:00",
       "sourceType": "auto-jsonld",
       "priority": 48,
       "sessionEvidence": {
@@ -213,17 +213,17 @@
         "maxMonths": 72,
         "venue": "Casa da Música · Sala Ensaio 2",
         "sourceUrl": "https://casadamusica.com/event/som-de-la-e-de-ca-2/?selected_session=57394",
-        "checkedAt": "2027-01-01T18:28:08.381100+00:00",
+        "checkedAt": "2027-01-02T16:12:11.689277+00:00",
         "kind": "official-programme"
       },
       "settingEvidence": {
         "sourceUrl": "https://casadamusica.com/event/som-de-la-e-de-ca-2/?selected_session=57394",
-        "checkedAt": "2027-01-01T18:28:08.381100+00:00",
+        "checkedAt": "2027-01-02T16:12:11.689277+00:00",
         "text": "Sala Ensaio 2"
       },
       "bookingEvidence": {
         "sourceUrl": "https://casadamusica.com/event/som-de-la-e-de-ca-2/?selected_session=57394",
-        "checkedAt": "2027-01-01T18:28:08.381100+00:00",
+        "checkedAt": "2027-01-02T16:12:11.689277+00:00",
         "kind": "official-purchase-interface"
       },
       "validationStatus": "verified",
@@ -265,8 +265,8 @@
       "indoor": null,
       "confidence": "structured-official",
       "evidence": "Dados estruturados do evento; vagas não confirmadas.",
-      "evidenceDate": "2027-01-01",
-      "discoveredAt": "2027-01-01T18:28:49+00:00",
+      "evidenceDate": "2027-01-02",
+      "discoveredAt": "2027-01-02T16:12:57+00:00",
       "sourceType": "auto-jsonld",
       "priority": 48,
       "sessionEvidence": {
@@ -277,7 +277,7 @@
         "maxMonths": 36,
         "venue": "Oficina Josefina",
         "sourceUrl": "https://www.oficinajosefina.com/beb%C3%A9s",
-        "checkedAt": "2027-01-01T18:28:08.381100+00:00",
+        "checkedAt": "2027-01-02T16:12:11.689277+00:00",
         "kind": "official-programme"
       },
       "validationStatus": "verified",
@@ -319,8 +319,8 @@
       "indoor": true,
       "confidence": "structured-listing",
       "evidence": "Dados estruturados do evento; vagas não confirmadas.",
-      "evidenceDate": "2027-01-01",
-      "discoveredAt": "2027-01-01T18:31:04+00:00",
+      "evidenceDate": "2027-01-02",
+      "discoveredAt": "2027-01-02T16:13:14+00:00",
       "sourceType": "auto-jsonld",
       "priority": 48,
       "sessionEvidence": {
@@ -331,17 +331,17 @@
         "maxMonths": 72,
         "venue": "Casa da Música · Sala 2",
         "sourceUrl": "https://casadamusica.com/event/a-flauta-magica-do-mozart-5/?selected_session=57119",
-        "checkedAt": "2027-01-01T18:28:08.381100+00:00",
+        "checkedAt": "2027-01-02T16:12:11.689277+00:00",
         "kind": "official-programme"
       },
       "settingEvidence": {
         "sourceUrl": "https://casadamusica.com/event/a-flauta-magica-do-mozart-5/?selected_session=57119",
-        "checkedAt": "2027-01-01T18:28:08.381100+00:00",
+        "checkedAt": "2027-01-02T16:12:11.689277+00:00",
         "text": "Sala 2"
       },
       "bookingEvidence": {
         "sourceUrl": "https://casadamusica.com/event/a-flauta-magica-do-mozart-5/?selected_session=57119",
-        "checkedAt": "2027-01-01T18:28:08.381100+00:00",
+        "checkedAt": "2027-01-02T16:12:11.689277+00:00",
         "kind": "official-purchase-interface"
       },
       "validationStatus": "verified",
@@ -383,8 +383,8 @@
       "indoor": true,
       "confidence": "structured-listing",
       "evidence": "Dados estruturados do evento; vagas não confirmadas.",
-      "evidenceDate": "2027-01-01",
-      "discoveredAt": "2027-01-01T18:31:04+00:00",
+      "evidenceDate": "2027-01-02",
+      "discoveredAt": "2027-01-02T16:13:14+00:00",
       "sourceType": "auto-jsonld",
       "priority": 48,
       "sessionEvidence": {
@@ -395,17 +395,17 @@
         "maxMonths": 72,
         "venue": "Casa da Música · Sala 2",
         "sourceUrl": "https://casadamusica.com/event/a-flauta-magica-do-mozart-5/?selected_session=57119",
-        "checkedAt": "2027-01-01T18:28:08.381100+00:00",
+        "checkedAt": "2027-01-02T16:12:11.689277+00:00",
         "kind": "official-programme"
       },
       "settingEvidence": {
         "sourceUrl": "https://casadamusica.com/event/a-flauta-magica-do-mozart-5/?selected_session=57119",
-        "checkedAt": "2027-01-01T18:28:08.381100+00:00",
+        "checkedAt": "2027-01-02T16:12:11.689277+00:00",
         "text": "Sala 2"
       },
       "bookingEvidence": {
         "sourceUrl": "https://casadamusica.com/event/a-flauta-magica-do-mozart-5/?selected_session=57119",
-        "checkedAt": "2027-01-01T18:28:08.381100+00:00",
+        "checkedAt": "2027-01-02T16:12:11.689277+00:00",
         "kind": "official-purchase-interface"
       },
       "validationStatus": "verified",
@@ -447,8 +447,8 @@
       "indoor": true,
       "confidence": "structured-listing",
       "evidence": "Dados estruturados do evento; vagas não confirmadas.",
-      "evidenceDate": "2027-01-01",
-      "discoveredAt": "2027-01-01T18:31:04+00:00",
+      "evidenceDate": "2027-01-02",
+      "discoveredAt": "2027-01-02T16:13:14+00:00",
       "sourceType": "auto-jsonld",
       "priority": 48,
       "sessionEvidence": {
@@ -459,17 +459,17 @@
         "maxMonths": 72,
         "venue": "Casa da Música · Sala 2",
         "sourceUrl": "https://casadamusica.com/event/a-flauta-magica-do-mozart-5/?selected_session=57119",
-        "checkedAt": "2027-01-01T18:28:08.381100+00:00",
+        "checkedAt": "2027-01-02T16:12:11.689277+00:00",
         "kind": "official-programme"
       },
       "settingEvidence": {
         "sourceUrl": "https://casadamusica.com/event/a-flauta-magica-do-mozart-5/?selected_session=57119",
-        "checkedAt": "2027-01-01T18:28:08.381100+00:00",
+        "checkedAt": "2027-01-02T16:12:11.689277+00:00",
         "text": "Sala 2"
       },
       "bookingEvidence": {
         "sourceUrl": "https://casadamusica.com/event/a-flauta-magica-do-mozart-5/?selected_session=57119",
-        "checkedAt": "2027-01-01T18:28:08.381100+00:00",
+        "checkedAt": "2027-01-02T16:12:11.689277+00:00",
         "kind": "official-purchase-interface"
       },
       "validationStatus": "verified",
@@ -511,8 +511,8 @@
       "indoor": null,
       "confidence": "structured-official",
       "evidence": "Dados estruturados do evento; vagas não confirmadas.",
-      "evidenceDate": "2027-01-01",
-      "discoveredAt": "2027-01-01T18:28:49+00:00",
+      "evidenceDate": "2027-01-02",
+      "discoveredAt": "2027-01-02T16:12:57+00:00",
       "sourceType": "auto-jsonld",
       "priority": 48,
       "sessionEvidence": {
@@ -523,7 +523,7 @@
         "maxMonths": 36,
         "venue": "Oficina Josefina",
         "sourceUrl": "https://www.oficinajosefina.com/beb%C3%A9s",
-        "checkedAt": "2027-01-01T18:28:08.381100+00:00",
+        "checkedAt": "2027-01-02T16:12:11.689277+00:00",
         "kind": "official-programme"
       },
       "validationStatus": "verified",
@@ -565,8 +565,8 @@
       "indoor": true,
       "confidence": "structured-listing",
       "evidence": "Dados estruturados do evento; vagas não confirmadas.",
-      "evidenceDate": "2027-01-01",
-      "discoveredAt": "2027-01-01T18:31:04+00:00",
+      "evidenceDate": "2027-01-02",
+      "discoveredAt": "2027-01-02T16:13:15+00:00",
       "sourceType": "auto-jsonld",
       "priority": 48,
       "sessionEvidence": {
@@ -577,17 +577,17 @@
         "maxMonths": 72,
         "venue": "Casa da Música · Sala Ensaio 2",
         "sourceUrl": "https://casadamusica.com/event/som-de-la-e-de-ca-2/?selected_session=57394",
-        "checkedAt": "2027-01-01T18:28:08.381100+00:00",
+        "checkedAt": "2027-01-02T16:12:11.689277+00:00",
         "kind": "official-programme"
       },
       "settingEvidence": {
         "sourceUrl": "https://casadamusica.com/event/som-de-la-e-de-ca-2/?selected_session=57394",
-        "checkedAt": "2027-01-01T18:28:08.381100+00:00",
+        "checkedAt": "2027-01-02T16:12:11.689277+00:00",
         "text": "Sala Ensaio 2"
       },
       "bookingEvidence": {
         "sourceUrl": "https://casadamusica.com/event/som-de-la-e-de-ca-2/?selected_session=57394",
-        "checkedAt": "2027-01-01T18:28:08.381100+00:00",
+        "checkedAt": "2027-01-02T16:12:11.689277+00:00",
         "kind": "official-purchase-interface"
       },
       "validationStatus": "verified",
@@ -629,8 +629,8 @@
       "indoor": true,
       "confidence": "structured-listing",
       "evidence": "Dados estruturados do evento; vagas não confirmadas.",
-      "evidenceDate": "2027-01-01",
-      "discoveredAt": "2027-01-01T18:31:04+00:00",
+      "evidenceDate": "2027-01-02",
+      "discoveredAt": "2027-01-02T16:13:15+00:00",
       "sourceType": "auto-jsonld",
       "priority": 48,
       "sessionEvidence": {
@@ -641,17 +641,17 @@
         "maxMonths": 72,
         "venue": "Casa da Música · Sala Ensaio 2",
         "sourceUrl": "https://casadamusica.com/event/som-de-la-e-de-ca-2/?selected_session=57394",
-        "checkedAt": "2027-01-01T18:28:08.381100+00:00",
+        "checkedAt": "2027-01-02T16:12:11.689277+00:00",
         "kind": "official-programme"
       },
       "settingEvidence": {
         "sourceUrl": "https://casadamusica.com/event/som-de-la-e-de-ca-2/?selected_session=57394",
-        "checkedAt": "2027-01-01T18:28:08.381100+00:00",
+        "checkedAt": "2027-01-02T16:12:11.689277+00:00",
         "text": "Sala Ensaio 2"
       },
       "bookingEvidence": {
         "sourceUrl": "https://casadamusica.com/event/som-de-la-e-de-ca-2/?selected_session=57394",
-        "checkedAt": "2027-01-01T18:28:08.381100+00:00",
+        "checkedAt": "2027-01-02T16:12:11.689277+00:00",
         "kind": "official-purchase-interface"
       },
       "validationStatus": "verified",
@@ -693,8 +693,8 @@
       "indoor": null,
       "confidence": "structured-official",
       "evidence": "Dados estruturados do evento; vagas não confirmadas.",
-      "evidenceDate": "2027-01-01",
-      "discoveredAt": "2027-01-01T18:28:49+00:00",
+      "evidenceDate": "2027-01-02",
+      "discoveredAt": "2027-01-02T16:12:57+00:00",
       "sourceType": "auto-jsonld",
       "priority": 48,
       "sessionEvidence": {
@@ -705,7 +705,7 @@
         "maxMonths": 36,
         "venue": "Oficina Josefina",
         "sourceUrl": "https://www.oficinajosefina.com/beb%C3%A9s",
-        "checkedAt": "2027-01-01T18:28:08.381100+00:00",
+        "checkedAt": "2027-01-02T16:12:11.689277+00:00",
         "kind": "official-programme"
       },
       "validationStatus": "verified",
@@ -747,8 +747,8 @@
       "indoor": null,
       "confidence": "structured-official",
       "evidence": "Dados estruturados do evento; vagas não confirmadas.",
-      "evidenceDate": "2027-01-01",
-      "discoveredAt": "2027-01-01T18:28:49+00:00",
+      "evidenceDate": "2027-01-02",
+      "discoveredAt": "2027-01-02T16:12:57+00:00",
       "sourceType": "auto-jsonld",
       "priority": 48,
       "sessionEvidence": {
@@ -759,7 +759,7 @@
         "maxMonths": 36,
         "venue": "Oficina Josefina",
         "sourceUrl": "https://www.oficinajosefina.com/beb%C3%A9s",
-        "checkedAt": "2027-01-01T18:28:08.381100+00:00",
+        "checkedAt": "2027-01-02T16:12:11.689277+00:00",
         "kind": "official-programme"
       },
       "validationStatus": "verified",
@@ -3285,8 +3285,8 @@
       "category": "Natureza",
       "description": "Aquário para todas as idades. Menores de 16 anos acompanhados por um adulto. Compra de bilhetes sujeita às condições do aquário.",
       "weekendHours": "Sábados e domingos: 10:00–19:00 · última entrada às 18:15.",
-      "validFrom": "2027-01-01",
-      "validUntil": "2027-02-15",
+      "validFrom": "2027-01-02",
+      "validUntil": "2027-02-16",
       "periodLabel": "Horário habitual de fim de semana",
       "price": "Bilhetes pagos · preço por confirmar",
       "bookingUrl": "https://www.visitsealife.com/porto/visitar/bilhetes-e-passes/bilhetes/",
@@ -3299,7 +3299,7 @@
         "https://www.visitsealife.com/porto/en/plan-your-visit/before-you-visit/opening-hours/",
         "https://www.visitsealife.com/porto/encontrar/informacoes/ajuda/"
       ],
-      "checkedAt": "2027-01-01T18:28:08.381100+00:00",
+      "checkedAt": "2027-01-02T16:12:11.689277+00:00",
       "sourceType": "official-outing",
       "sourceName": "SEA LIFE Porto",
       "distanceKm": 3.6866,
@@ -3333,7 +3333,7 @@
       "evidenceUrls": [
         "https://visitmaia.pt/public/eventos/mercadinho-de-natal-maia-natal-2026"
       ],
-      "checkedAt": "2027-01-01T18:28:08.381100+00:00",
+      "checkedAt": "2027-01-02T16:12:11.689277+00:00",
       "sourceType": "official-outing",
       "sourceName": "Maia · Mercadinho de Natal",
       "distanceKm": 5.5892,
